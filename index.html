@@ -70,8 +70,8 @@ article,#shortcuts a{--track:var(--a)}
 .actions a:hover{color:var(--ink)}
 #pool{background:var(--pane);border:1px solid var(--edge);display:block;color:var(--ink);overflow:visible}
 #pool text{font-family:-apple-system,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
-#featured,#plays,#experiments,#duel,#cinema{border-top:1px solid var(--edge);padding-top:24px}
-#films{margin-top:20px}
+#films,#plays,#experiments,#duel,#cinema{border-top:1px solid var(--edge);padding-top:24px}
+#featured{margin-top:20px}
 #films>.line{justify-content:flex-start;gap:10px 14px}
 #filmCount{margin-left:auto}
 #genres span{font-size:12px;margin-left:4px;color:var(--muted)}
@@ -169,19 +169,23 @@ footer p{max-width:80ch;font-size:13px}
 <option value="4">4 fps</option>
 </select>
 </div>
-<nav id="nav"><a href="#films">游戏录像</a><a href="#featured">精选赛道</a><a href="https://github.com/guoshaoyang-pku/open-tas-bench/tree/main/harbor" target="_blank" rel="noopener">Agent接入</a><a href="report.html">论文<span class="coming-tag">Coming</span></a></nav>
+<nav id="nav"><a href="#featured">精选赛道</a><a href="#films">游戏录像</a><a href="https://github.com/guoshaoyang-pku/open-tas-bench/tree/main/harbor" target="_blank" rel="noopener">Agent接入</a><a href="report.html">论文<span class="coming-tag">Coming</span></a></nav>
 </header>
 <main>
-<section id="films" hidden>
+<section id="featured">
 <div class="intro-bar">
-<h1>确定性游戏录像与轨迹</h1>
+<h1>精选赛道</h1>
 <div class="stats" id="stats"></div>
 </div>
-<p class="intro-sub" style="margin:-8px 0 16px">白底极简展示页 · 可视区域内静音录像自动播放；未录满全程的游戏按低帧率自动循环播放采样轨迹。</p>
-<div class="line"><div class="choices" id="genres" role="group" aria-label="按玩法筛选游戏录像"></div><span id="filmCount" class="sub" role="status"></span></div>
+<p class="intro-sub" style="margin:-8px 0 16px">白底极简展示页 · 三条精选赛道与全部游戏录像均支持可视区域自动播放（有 MP4 放静音录像，其余按低帧率循环原帧）。</p>
+<nav id="shortcuts" aria-label="直达精选赛道"></nav>
+<div id="tracks"></div>
+</section>
+<section id="films" hidden>
+<div class="line"><h2>游戏录像墙</h2><span id="filmCount" class="sub" role="status"></span></div>
+<div class="line"><div class="choices" id="genres" role="group" aria-label="按玩法筛选游戏录像"></div></div>
 <div id="reels"></div>
 </section>
-<section id="featured"><div class="line"><h2>三条精选赛道</h2></div><nav id="shortcuts" aria-label="直达精选赛道"></nav><div id="tracks"></div></section>
 <section id="plays" hidden><div class="line"><h2>赛车与竞速</h2><div class="stats" id="racingCount"></div></div><div id="racer"></div></section>
 <section id="experiments" hidden><div class="line"><h2>弹射与物理实验</h2><span class="sub">独立实验 · 未入榜</span></div><div id="lineup"></div></section>
 <section id="cinema"><div class="line shelf"><h2>全部游戏轨迹</h2>
