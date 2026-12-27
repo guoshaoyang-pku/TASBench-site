@@ -2,10 +2,10 @@
   "schema_version": 1,
   "sources": {
     "sha256": {
-      "data/game_categories.json": "34b015969f14454bb18da9c48484b591f8b526343cdfaeb7a8569b1d1d82f56a",
-      "data/leaderboard.json": "a2375d65ee65b1ef1dcc897b8071ee9b9d5d97e0cf5a08f0c7eaeeccb4026cc1"
+      "data/game_categories.json": "1e348b03c438813ddc8c3ea43f4db83fb7e4b350871760cb02d9926b2cb0d4e7",
+      "data/leaderboard.json": "c51a5aa56d3be50f0f7ac387dd90717cb7b006c95457fe9db83e07d340a9a323"
     },
-    "board_generated_at": "2026-12-26T03:06:35+00:00",
+    "board_generated_at": "2026-12-26T13:25:59+00:00",
     "run_manifest_sha256": "9282432bbbca394bb12b6736da21a78bf9a97d0f5f861da51b1d1524ca3c805e"
   },
   "category": {

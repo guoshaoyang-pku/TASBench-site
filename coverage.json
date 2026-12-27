@@ -1,9 +1,9 @@
 {
   "scope": "leaderboard",
   "totals": {
-    "environments": 644,
-    "runs": 5097,
-    "levels": 2933,
+    "environments": 645,
+    "runs": 5113,
+    "levels": 2949,
     "all_media": {
       "environments": 249,
       "runs": 254,
@@ -224,9 +224,9 @@
     },
     {
       "name": "棋类对弈",
-      "environments": 80,
-      "runs": 949,
-      "levels": 664,
+      "environments": 81,
+      "runs": 965,
+      "levels": 680,
       "all_media": {
         "environments": 12,
         "runs": 12,
