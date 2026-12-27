@@ -24,6 +24,7 @@ nav,footer,.stats{color:var(--muted);font-size:14px}
 #nav a{display:flex;align-items:center;min-height:38px;color:var(--muted)}
 #nav a:hover{color:var(--ink)}
 #nav a:first-child{color:var(--ink);font-weight:600}
+.coming-tag{display:inline-flex;align-items:center;padding:1px 6px;margin-left:5px;border-radius:999px;font-size:11px;font-weight:650;color:var(--a);background:var(--a-soft);border:1px solid var(--a-line);line-height:1.4}
 .playbar{gap:6px}
 #filmLink{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 11px;border-radius:999px;background:var(--a-soft);color:var(--a);border:1px solid var(--a-line);font-weight:600;font-size:13px;white-space:nowrap}
 #filmLink:hover{background:#ccfbf1}
@@ -168,7 +169,7 @@ footer p{max-width:80ch;font-size:13px}
 <option value="4">4 fps</option>
 </select>
 </div>
-<nav id="nav"><a href="#films">游戏录像</a><a href="#featured">精选赛道</a><a id="motors" href="#plays">竞速</a><a href="#cinema">全部游戏</a><a href="leaderboard.html#scores">成绩表</a></nav>
+<nav id="nav"><a href="#films">游戏录像</a><a href="#featured">精选赛道</a><a href="https://github.com/guoshaoyang-pku/open-tas-bench/tree/main/harbor" target="_blank" rel="noopener">Agent接入</a><a href="report.html">论文<span class="coming-tag">Coming</span></a></nav>
 </header>
 <main>
 <section id="films" hidden>
@@ -381,10 +382,6 @@ function timeline(pair){
 const board=data.gallery,other=data.independent,clips=data.trials?.clips||[],tot=data.trials?.totals;
 const nativeUrl=c=>'native.html#'+c.id,ownUrl=c=>'independent.html#'+c.id,trialUrl=c=>'arena.html?clip='+c.key;
 const official=k=>clips.find(c=>c.key===k);
-if(has('categories'))$('nav').append(link('categories.html','全部分类'));
-if(has('pvz'))$('nav').append(link('pvz.html','PvZ'));
-if(has('harbor'))$('nav').append(link('harbor.html','Harbor 基准'));
-if(has('report'))$('nav').append(link('report.html','技术报告与投稿'));
 if(has('archive'))$('foot').append(link('archive.html','早期审计'));
 count('stats',data.environments,'个榜单环境');count('stats',data.total,'条成绩');
 count('stats',board.length+other.length+clips.length,'组可视化游戏');
@@ -406,13 +403,14 @@ const boardFilms=board.filter(c=>c.film&&c.movie);
 const otherFilms=other.filter(c=>c.film&&c.movie);
 const allFilms=[
  ...boardFilms.map(c=>({id:c.id,title:c.title,result:c.result,genre:c.genre,discipline:c.discipline,image:c.image,movie:c.movie,url:nativeUrl(c),label:statusLabel(c),caution:limited(c),prefix:c.coverage==='prefix'})),
- ...otherFilms.map(c=>({id:c.id,title:c.title,result:c.description,genre:c.track==='pvz'?'PvZ 模拟渲染':c.track==='physics'?'物理实验':c.track==='racing'?'竞速':'I Wanna 独立',discipline:'independent',image:c.image,movie:c.movie,url:ownUrl(c),label:c.scope,caution:false,prefix:false}))
+ ...otherFilms.map(c=>({id:c.id,title:c.title,result:c.description,genre:c.track==='pvz'?'PvZ 模拟渲染':c.track==='physics'?'物理实验':c.track==='racing'?'竞速':'I Wanna 独立',discipline:'independent',image:c.image,movie:c.movie,url:ownUrl(c),label:c.scope,caution:false,prefix:false})),
+ ...clips.slice(0,6).map(c=>({id:'terr-'+c.key,title:'泰拉瑞亚 · '+c.title,result:c.seconds.toFixed(2)+' 秒 · '+(c.result==='victory'?(c.hits?'获胜':'无伤获胜'):c.result==='death'?'阵亡':'未击败')+' · 受击 '+c.hits+' 次',genre:'泰拉瑞亚 Boss',discipline:'terraria',image:c.image,movie:'fights/'+c.key+'.mp4',url:trialUrl(c),label:'独立试炼',caution:false,prefix:false}))
 ];
 if(allFilms.length){
  $('films').hidden=$('filmLink').hidden=false;
  $('filmLink').textContent='录像 '+fmt(allFilms.length)+' 段';
  const genres=$('genres');
- const labels={...kinds,deathless:'零死亡',graze:'擦弹',clean:'零碰撞'};
+ const labels={...kinds,terraria:'泰拉瑞亚',deathless:'零死亡',graze:'擦弹',clean:'零碰撞'};
  const matches=(c,key)=>!key||(kinds[key]?c.discipline===key:!c.caution&&searchable(c.result).includes(labels[key]));
  const choices=Object.keys(labels).filter(key=>allFilms.some(c=>matches(c,key))&&!allFilms.every(c=>matches(c,key)));
  function selectFilms(key){
@@ -451,7 +449,7 @@ if(terr){
  const title='泰拉瑞亚',win=terr.result==='victory';
  const result=terr.seconds.toFixed(2)+' 秒'+(win?(terr.hits?'获胜':'无伤获胜'):terr.result==='death'?'阵亡':'未击败');
  const story=terr.title+'，'+(terr.custom?'自定义场地。':'官方场地。')+'逐帧查看走位、受击与弹幕空隙。';
- feature('01 独立试炼 · '+tot.bosses+' 种 Boss',title,story,shot(terr.image,terr.title,true),trialUrl(terr),
+ feature('01 独立试炼 · '+tot.bosses+' 种 Boss',title,story,videoBox('fights/'+terr.key+'.mp4',terr.image,terr.title+' · 泰拉瑞亚 Boss 录像'),trialUrl(terr),
  [[trialUrl(terr),'看战斗录像 ↗'],[has('compare')&&official('df_ocean_night')&&official('df_ocean_night-offset')&&'#duel','两种场地对照'],[has('editor')&&'editor.html','定制场地'],[has('progression')&&'progression.html','流程首杀']],result)
 }
 const iw=board.find(c=>c.game==='ext_iwanna_aiwana')||board.find(c=>c.game.includes('iwanna')),demo=other.find(c=>c.id==='iwanna-local');
@@ -464,7 +462,7 @@ if(data.pool||pv){
  const copy=pv?pv.description:('泳池六炮，定时策略发射 '+w.cob_shots+' 炮，临场反应发射 '+b.cob_shots+' 炮。');
  const media=pv?(pv.movie?videoBox(pv.movie,pv.image,pv.title):seqBox(pv.frames,pv.image,pv.title)):timeline(data.pool);
  feature('02 '+(pv?pv.scope:'微环境时序 · 模拟渲染待导入'),'植物大战僵尸',copy,media,pv?ownUrl(pv):href,
- [[pv&&ownUrl(pv),'查看渲染录像 ↗'],[href,has('pvz')?'对照两套时序 ↗':'查看节奏操作 ↗'],['leaderboard.html#env=pvz_micro','布阵策略']],w?'消灭 '+w.kills+'/'+w.total_spawned+' 只':'')
+ [[pv&&ownUrl(pv),'查看渲染录像 ↗'],[href,has('pvz')?'对照两套时序 ↗':'查看节奏操作 ↗'],['pvz.html','布阵策略']],w?'消灭 '+w.kills+'/'+w.total_spawned+' 只':'')
 }
 if(iw||demo||dual){
  const node=deep||dual||iw||demo,href=node===deep?ownUrl(deep):dual?ownUrl(dual):iw?nativeUrl(iw):ownUrl(demo);
@@ -485,7 +483,7 @@ if(race){
  const note=el('div');note.append(el('span',race.genre,'eyebrow'),el('h3',race.title),el('p',race.description),el('div',race.result,'speed'),el('div',statusLabel(race),limited(race)?'sub caution':'sub yes'));
  actions(note,[[data.race.rally&&'rally-compare.html',data.race.sub60?'59.992 秒候选 · 双屏对照 ↗':'同里程对照两条路线 ↗'],[nativeUrl(race),race.film?'看赛道录像 ↗':'看赛道 ↗'],[has('racing')&&'racing.html','竞速专题'],[has('splits')&&'splits.html','导入分段'],[data.race.candidates>0&&has('racing')&&'racing.html#revised',data.race.candidates+' 条新路线'],['#cinema','全部竞速画面']]);note.lastChild.lastChild.onclick=()=>setFilter('竞速');
  $('racer').append(media,note)
-}else $('motors').hidden=true;
+}
 
 // Section 4: Physics experiments
 for(const [key,newKey] of [['slingshot','slingshot-reversal-stills'],['garage-automatic','garage-w77-auto-254'],['garage-throw','garage-w77-throw-visible-138'],['garage-drag','garage-w77-drag-visible-108']]){
@@ -497,7 +495,7 @@ for(const [key,newKey] of [['slingshot','slingshot-reversal-stills'],['garage-au
  art.append(media,mlink);$('lineup').append(art)
 }
 if($('lineup').childElementCount){
- $('experiments').hidden=false;$('nav').insertBefore(link('#experiments','物理实验'),$('motors').nextSibling)
+ $('experiments').hidden=false
 }
 
 // Section 5: All games grid (every single card auto-plays MP4 or low-FPS frames!)
@@ -509,7 +507,7 @@ $('scope').textContent='榜单中有 '+envCount(scopes[0])+' 个环境可看原�
 const cards=[];
 for(const c of board)cards.push({title:c.title,image:c.image,frames:c.frames,movie:c.movie,url:nativeUrl(c),info:c.result,label:statusLabel(c),film:c.film,media:c.movie?'静音 MP4':c.count+' 帧循环',group:c.coverage==='diagram'?'物理图':'入榜操作',tags:[kinds[c.discipline],c.game.includes('iwanna')?'I Wanna':''],partial:limited(c),keyword:c.genre+' '+c.game+' '+c.description});
 for(const c of other)cards.push({title:c.title,image:c.image,frames:c.frames,movie:c.movie,url:ownUrl(c),info:c.description,label:c.scope,film:c.film,media:c.movie?'静音 MP4':c.count+' 帧循环',group:'独立样例',tags:[c.track==='racing'?'竞速':c.track==='physics'?'物理实验':c.track==='pvz'?'PvZ':c.track==='iwanna'?'I Wanna':''],keyword:c.track});
-for(const c of [...clips].sort((a,b)=>Number(a.custom)-Number(b.custom)))cards.push({title:c.title+' · '+(c.custom?'自定义场':'官方场'),image:c.image,frames:[c.image],movie:null,url:trialUrl(c),info:c.seconds.toFixed(2)+' 秒 · '+(c.result==='victory'?'获胜':c.result==='death'?'阵亡':'未击败')+' · 受击 '+c.hits+' 次',film:true,media:'1080p60',label:'独立试炼',group:'泰拉瑞亚',keyword:c.boss+' '+c.scenario+' Terraria'});
+for(const c of [...clips].sort((a,b)=>Number(a.custom)-Number(b.custom)))cards.push({title:c.title+' · '+(c.custom?'自定义场':'官方场'),image:c.image,frames:[c.image],movie:'fights/'+c.key+'.mp4',url:trialUrl(c),info:c.seconds.toFixed(2)+' 秒 · '+(c.result==='victory'?'获胜':c.result==='death'?'阵亡':'未击败')+' · 受击 '+c.hits+' 次',film:true,media:'静音 MP4',label:'独立试炼',group:'泰拉瑞亚',keyword:c.boss+' '+c.scenario+' Terraria'});
 const groups=['全部',...new Set(cards.flatMap(c=>[c.group,...(c.tags||[])].filter(Boolean)))],controls=new Map();
 let mode=groups.includes(saved.mode)?saved.mode:'全部',only=!!saved.only;
 $('search').value=saved.query||'';
