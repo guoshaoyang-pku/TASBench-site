@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>原生回放馆 · OpenTASBench</title>
+<title>原生回放馆 · TASBench</title>
 <style>
 :root{color-scheme:light;--bg:#ffffff;--panel:#f8fafc;--ink:#111827;--muted:#4b5563;--rule:#e5e7eb;--em:#0f766e;--em-soft:#f0fdfa;--warn:#b45309}
 *{box-sizing:border-box}
@@ -568,7 +568,7 @@ function select(c){
  if(!c)return;
  stopFramePlay();
  active=c;video.pause();video.removeAttribute('src');video.load();
- set('title',c.title);document.title=c.title+' · OpenTASBench';set('genre',c.genre);
+ set('title',c.title);document.title=c.title+' · TASBench';set('genre',c.genre);
  resultText($('result'),c.result);
  seek.setAttribute('aria-label',c.coverage==='diagram'?'选择物理图':'按张选择采样原图');
  $('kind').classList.toggle('limited',c.coverage==='prefix'||c.coverage==='diagram');
