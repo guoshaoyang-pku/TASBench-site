@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>官方与自定义场地 · 双屏回放</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1216;--well:#141d23;--fg:#edf4f4;--dim:#a9b9bf;--mint:#83e4c6;--amber:#ffbf73;--line:#2b3a42}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.6 -apple-system,"PingFang SC",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{width:min(94%,1720px);margin:0 auto;padding:18px 0 50px}
+nav,.row,.tools,.line,.links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+nav,.row,.line{justify-content:space-between}nav{border-bottom:1px solid var(--line);padding-bottom:14px}
+nav b{font-size:12px;letter-spacing:.1em;color:var(--dim)}
+h1,h2,p{margin:0}h1{font-size:clamp(22px,2vw,32px)}h2{font-size:17px;line-height:1.3}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}p,small,output,footer{color:var(--dim)}
+button,select{font:inherit;background:#18242b;border:1px solid #394c56;cursor:pointer;color:inherit;padding:6px 12px;border-radius:7px;max-width:100%}
+button:disabled{opacity:.42}button:hover:not(:disabled){border-color:var(--mint)}:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
+#intro{margin:20px 0 16px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:17px}
+article{min-width:0;background:var(--well);border:1px solid var(--line);border-radius:10px;overflow:hidden;--tint:var(--mint)}
+article+article{--tint:var(--amber)}article .line{padding:12px 14px}article h2,article strong{color:var(--tint)}
+.media{position:relative;background:black;aspect-ratio:16/9}video{display:block;width:100%;height:100%;object-fit:contain}
+.end{position:absolute;right:12px;bottom:12px;background:#0b1014eb;color:white;padding:4px 10px;border-radius:4px;font-size:12px}
+.reading{padding:11px 14px}.data{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 13px;align-items:baseline}
+.data b{font-size:18px}.data span,.data output{color:var(--dim)}.reading p{margin:6px 0 10px}
+.tools{margin:10px 0}#start{background:var(--mint);color:#061b17;border-color:var(--mint);font-weight:600;min-width:6em}
+#time{margin-left:auto;text-align:right}.timeline{padding:12px 0;margin-bottom:10px;border-bottom:1px solid var(--line)}
+#frame{width:100%;accent-color:var(--mint);cursor:ew-resize;margin:0;vertical-align:middle}.rail{height:9px;background:#1d2933;margin:5px 0;border-radius:3px;overflow:hidden}.rail i{display:block;height:100%;background:var(--mint)}.rail+.rail i{background:var(--amber)}
+#warning{color:var(--amber);overflow-wrap:anywhere}#error{color:#ffa393}.line small{font-size:13px}.links{gap:10px 16px}
+footer{margin-top:15px;font-size:13px;max-width:92ch}
+@media(max-width:840px){.grid{grid-template-columns:1fr;gap:10px}main{padding-top:12px}.reading{padding:7px 10px}.reading p{margin:3px 0}article .line{padding:8px 10px}
+#intro{margin:12px 0}.tools{gap:6px}.tools button,.tools select{padding:5px 9px}#time{margin-left:0}h2{font-size:15px}.timeline{padding-top:5px}#dock{position:sticky;bottom:0;z-index:1;background:var(--bg);padding-bottom:7px}.rail{height:5px}.tools{margin:6px 0}}
+</style></head><body><main>
+<nav><b>OPEN TAS BENCH　 /　 TERRARIA</b><div class="links"><a id="return" href="arena.html">单场回放</a><a href="editor.html">编辑平台</a></div></nav>
+<div class="row" id="intro"><h1>官方与自定义场地</h1><div class="tools"><span id="count"></span><select aria-label="对照场景" id="choose"></select></div></div>
+<div id="panes" class="grid"></div>
+<template id="panel">
+<article><div class="line"><h2></h2><div class="metrics"></div></div>
+<div class="media"><video muted playsinline preload="auto" disablepictureinpicture></video><div hidden class="end">战斗已结束 · 保留末帧</div></div>
+<div class="reading">
+<div class="data"><b class="hp"></b><span class="shots"></span><output class="tick"></output></div>
+<p class="layout"></p><div class="links"><a class="solo">单独观看 ↗</a><a class="edit">编辑此场地 ↗</a><a class="receipt">收据</a></div>
+</div></article></template>
+<div class="timeline" id="dock">
+<div class="tools"><button id="start">播放两场</button><button id="back">−1 帧</button><button id="forward">+1 帧</button><select aria-label="速度" id="rate"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select>
+<button id="first">首个终点</button><button id="last">最后 5 秒</button><output id="time"></output></div>
+<input id="frame" type="range" aria-label="对齐两场的帧号" min="0" max="1" step="1" value="0"><div class="rail"><i></i></div><div class="rail"><i></i></div>
+</div>
+<p id="error" role="alert"></p><p id="warning" role="status"></p>
+<details id="inventory" hidden><summary>查看召唤前库存原值</summary><p id="quantities"></p></details>
+<footer>两段录像从战斗第 0 帧对齐。暂停和逐帧时，两侧跳到相同帧号。较短的一场结束后保留最后一帧。播放时两套解码器可能暂时相差几帧，可核对各自的帧号。独立试炼使用预设装备，战斗随机数各自生成。单条入选录像仅供观察走位和受击。</footer>
+</main>
+<script>
+'use strict';
+const pairs=[{"name":"ks_flat_day","title":"史莱姆王","differences":[],"note":"","clips":[{"key":"ks_flat_day","frames":2235,"layout":"official-v2-1217eaab16ffccc5","rows":[[12,180,0],[24,180,0],[36,180,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"ks_flat_day-offset","frames":2204,"layout":"custom-fecba6be716a7d4c","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":1,"result":"victory","hurts":[{"t":30.18,"damage":32,"source":"King Slime"}],"kit":{}}]},{"name":"eoc_flat_night","title":"克苏鲁之眼","differences":[],"note":"","clips":[{"key":"eoc_flat_night","frames":2416,"layout":"official-v2-8bb393633787a205","rows":[[12,180,0],[24,180,0],[36,180,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"eoc_flat_night-offset","frames":2839,"layout":"custom-d92e54627eadf26d","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"eow_surface_flat","title":"世界吞噬怪","differences":[],"note":"","clips":[{"key":"eow_surface_flat","frames":11490,"layout":"official-v2-a3e99d71fe1b6cb4","rows":[[40,96,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"eow_surface_flat-offset","frames":8109,"layout":"custom-21e47b0fd9a0e42a","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"boc_surface_flat","title":"克苏鲁之脑","differences":[],"note":"","clips":[{"key":"boc_surface_flat","frames":3219,"layout":"official-v2-b59b77d04f02c762","rows":[[12,120,0],[24,120,0],[36,120,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"boc_surface_flat-offset","frames":3027,"layout":"custom-6620385c5feec4c7","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"qb_jungle_flat","title":"蜂王","differences":[],"note":"","clips":[{"key":"qb_jungle_flat","frames":2753,"layout":"official-v2-d3bd9b220a593ae0","rows":[[12,120,0],[24,120,0],[36,120,0]],"hits":2,"result":"victory","hurts":[{"t":21.03,"damage":21,"source":"Queen Bee"},{"t":37.2,"damage":17,"source":"Queen Bee"}],"kit":{}},{"key":"qb_jungle_flat-offset","frames":2774,"layout":"custom-80eb6a9e6930820c","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":3,"result":"victory","hurts":[{"t":9.83,"damage":23,"source":"Queen Bee"},{"t":12.4,"damage":11,"source":"QueenBeeStinger"},{"t":35.88,"damage":23,"source":"Queen Bee"}],"kit":{}}]},{"name":"sk_dungeon_flat","title":"骷髅王","differences":[],"note":"","clips":[{"key":"sk_dungeon_flat","frames":2153,"layout":"official-v2-9e6261979267d99e","rows":[[12,120,0],[24,120,0],[36,120,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"sk_dungeon_flat-offset","frames":2084,"layout":"custom-f6fb2ee4aa52244f","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"dc_snow_flat_night","title":"独眼巨鹿","differences":["Weapons"],"note":"召唤前，官方场地剩 998 支狱炎箭，自定义场地剩 999 支。","clips":[{"key":"dc_snow_flat_night","frames":3243,"layout":"official-v2-2f20e4bcbce2a3fd","rows":[[12,120,0],[24,120,0],[36,120,0]],"hits":0,"result":"victory","hurts":[],"kit":{"Weapons":["MoltenFury × 1","HellfireArrow × 998"]}},{"key":"dc_snow_flat_night-offset","frames":3348,"layout":"custom-0b1e2d59a1918bb5","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{"Weapons":["MoltenFury × 1","HellfireArrow × 999"]}}]},{"name":"wof_bridge","title":"血肉墙","differences":[],"note":"","clips":[{"key":"wof_bridge","frames":2601,"layout":"official-v2-9519a8b5bfa1335d","rows":[[6,840,0]],"hits":1,"result":"victory","hurts":[{"t":41.12,"damage":18,"source":"EyeLaser"}],"kit":{}},{"key":"wof_bridge-offset","frames":2465,"layout":"custom-e5de881dcb0b0f12","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"qs_hallow_day","title":"史莱姆皇后","differences":[],"note":"","clips":[{"key":"qs_hallow_day","frames":5195,"layout":"official-v2-e34c006ba4aa47d7","rows":[[12,180,0],[24,180,0],[36,180,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"qs_hallow_day-offset","frames":4545,"layout":"custom-9f4bf195d78a75dd","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"tw_flat_night","title":"双子魔眼","differences":[],"note":"","clips":[{"key":"tw_flat_night","frames":4592,"layout":"official-v2-813bb8429bc1d27f","rows":[[12,120,0],[24,120,0],[36,120,0]],"hits":7,"result":"victory","hurts":[{"t":30.93,"damage":27,"source":"Spazmatism"},{"t":48.18,"damage":29,"source":"Spazmatism"},{"t":65.33,"damage":18,"source":"Spazmatism"},{"t":74,"damage":27,"source":"EyeFire"},{"t":74.68,"damage":40,"source":"EyeFire"},{"t":75.43,"damage":33,"source":"EyeFire"},{"t":76.1,"damage":29,"source":"EyeFire"}],"kit":{}},{"key":"tw_flat_night-offset","frames":4395,"layout":"custom-e583604f36a38fca","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"dst_flat_night","title":"毁灭者","differences":[],"note":"","clips":[{"key":"dst_flat_night","frames":7195,"layout":"official-v2-e30a6d497c76a640","rows":[[80,150,0]],"hits":5,"result":"victory","hurts":[{"t":28.7,"damage":9,"source":"HarpyFeather"},{"t":42.43,"damage":42,"source":"Wyvern"},{"t":92.25,"damage":24,"source":"DeathLaser"},{"t":93.43,"damage":15,"source":"DeathLaser"},{"t":107.12,"damage":22,"source":"DeathLaser"}],"kit":{}},{"key":"dst_flat_night-offset","frames":4406,"layout":"custom-0fbd5cd0311bfbf4","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":18,"result":"victory","hurts":[{"t":16.55,"damage":18,"source":"DeathLaser"},{"t":17.35,"damage":15,"source":"DeathLaser"},{"t":18.65,"damage":15,"source":"DeathLaser"},{"t":38.32,"damage":24,"source":"DeathLaser"},{"t":39.15,"damage":15,"source":"DeathLaser"},{"t":40.23,"damage":13,"source":"DeathLaser"},{"t":50.68,"damage":22,"source":"DeathLaser"},{"t":51.55,"damage":22,"source":"DeathLaser"},{"t":52.22,"damage":22,"source":"DeathLaser"},{"t":52.93,"damage":17,"source":"DeathLaser"},{"t":53.65,"damage":18,"source":"DeathLaser"},{"t":55.1,"damage":18,"source":"DeathLaser"},{"t":58.18,"damage":15,"source":"DeathLaser"},{"t":69.55,"damage":18,"source":"DeathLaser"},{"t":70.75,"damage":22,"source":"DeathLaser"},{"t":71.52,"damage":20,"source":"DeathLaser"},{"t":72.47,"damage":18,"source":"DeathLaser"},{"t":73.25,"damage":15,"source":"DeathLaser"}],"kit":{}}]},{"name":"sp_flat_night","title":"机械骷髅王","differences":[],"note":"","clips":[{"key":"sp_flat_night","frames":3079,"layout":"official-v2-26265cf25efa8587","rows":[[12,120,0],[24,120,0],[36,120,0]],"hits":4,"result":"victory","hurts":[{"t":27.88,"damage":47,"source":"BombSkeletronPrime"},{"t":47.85,"damage":32,"source":"Prime Vice"},{"t":48.52,"damage":28,"source":"Prime Saw"},{"t":49.38,"damage":29,"source":"DeathLaser"}],"kit":{}},{"key":"sp_flat_night-offset","frames":2587,"layout":"custom-a47c5d66cee098b7","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":3,"result":"victory","hurts":[{"t":3.48,"damage":29,"source":"DeathLaser"},{"t":10.15,"damage":27,"source":"Prime Vice"},{"t":15.08,"damage":31,"source":"Prime Vice"}],"kit":{}}]},{"name":"pl_jungle_enclosed","title":"世纪之花","differences":["Weapons"],"note":"召唤前，官方场地有 19,998 发叶绿弹，自定义场地有 19,997 发。差在第一组，第二组都是 9,999 发。","clips":[{"key":"pl_jungle_enclosed","frames":4726,"layout":"official-v2-911bf52d2b4bb472","rows":[[12,186,0],[24,186,0],[36,186,0],[48,186,0]],"hits":0,"result":"victory","hurts":[],"kit":{"Weapons":["Megashark × 1","GreaterHealingPotion × 10","ChlorophyteBullet × 9999","ChlorophyteBullet × 9999"]}},{"key":"pl_jungle_enclosed-offset","frames":4876,"layout":"custom-9d34d7fa63a89ae4","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{"Weapons":["Megashark × 1","GreaterHealingPotion × 10","ChlorophyteBullet × 9998","ChlorophyteBullet × 9999"]}}]},{"name":"gl_temple_enclosed","title":"石巨人","differences":[],"note":"","clips":[{"key":"gl_temple_enclosed","frames":16117,"layout":"official-v2-0ec71ee3934717b3","rows":[[11,186,0],[22,186,0],[33,186,0]],"hits":3,"result":"victory","hurts":[{"t":115.43,"damage":28,"source":"Golem Fist"},{"t":261.6,"damage":30,"source":"EyeBeam"},{"t":263.28,"damage":15,"source":"Fireball"}],"kit":{}},{"key":"gl_temple_enclosed-offset","frames":15544,"layout":"custom-2278af1d10708f13","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":4,"result":"victory","hurts":[{"t":40.37,"damage":12,"source":"Fireball"},{"t":44.83,"damage":10,"source":"Fireball"},{"t":174.9,"damage":28,"source":"Fireball"},{"t":182.23,"damage":24,"source":"Fireball"}],"kit":{}}]},{"name":"df_ocean_night","title":"猪龙鱼公爵","differences":[],"note":"","clips":[{"key":"df_ocean_night","frames":11596,"layout":"official-v2-e3e5a9230c27e5a2","rows":[[12,120,0],[24,120,0],[36,120,0]],"hits":3,"result":"victory","hurts":[{"t":158.05,"damage":97,"source":"Duke Fishron"},{"t":181.2,"damage":71,"source":"Duke Fishron"},{"t":182.22,"damage":81,"source":"Sharkron"}],"kit":{}},{"key":"df_ocean_night-offset","frames":7078,"layout":"custom-68089c3056702561","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":10,"result":"death","hurts":[{"t":33.78,"damage":67,"source":"Duke Fishron"},{"t":35.88,"damage":69,"source":"Sharkron"},{"t":112.75,"damage":76,"source":"Duke Fishron"},{"t":113.45,"damage":93,"source":"Sharkron"},{"t":114.12,"damage":70,"source":"Detonating Bubble"},{"t":114.9,"damage":80,"source":"Sharkron"},{"t":115.57,"damage":141,"source":"Cthulunado"},{"t":116.23,"damage":130,"source":"Cthulunado"},{"t":117.28,"damage":109,"source":"Cthulunado"},{"t":117.95,"damage":116,"source":"Cthulunado"}],"kit":{}}]},{"name":"eol_hallow_night","title":"光之女皇 · 夜","differences":[],"note":"","clips":[{"key":"eol_hallow_night","frames":4434,"layout":"official-v2-4f8c30287c93631a","rows":[[9,260,0],[18,260,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"eol_hallow_night-offset","frames":4531,"layout":"custom-c24d444e5cffd1c2","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"eol_daytime","title":"光之女皇 · 昼","differences":[],"note":"","clips":[{"key":"eol_daytime","frames":4616,"layout":"official-v2-31380211965dabb4","rows":[[9,260,0],[18,260,0]],"hits":0,"result":"victory","hurts":[],"kit":{}},{"key":"eol_daytime-offset","frames":4749,"layout":"custom-e0f73b1bf7353048","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"lc_dungeon_day","title":"拜月教邪教徒","differences":[],"note":"","clips":[{"key":"lc_dungeon_day","frames":3182,"layout":"official-v2-b3678d6fc7cc1137","rows":[[8,230,0],[16,230,0]],"hits":2,"result":"victory","hurts":[{"t":19.05,"damage":28,"source":"CultistBossFireBall"},{"t":38.83,"damage":75,"source":"Ancient Light"}],"kit":{}},{"key":"lc_dungeon_day-offset","frames":3806,"layout":"custom-7d9e5ce86bc4fcd8","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":0,"result":"victory","hurts":[],"kit":{}}]},{"name":"ml_flat_night","title":"月亮领主","differences":[],"note":"","clips":[{"key":"ml_flat_night","frames":10643,"layout":"official-v2-b6f3d8938467c407","rows":[[9,280,0],[18,280,0]],"hits":15,"result":"victory","hurts":[{"t":16.53,"damage":22,"source":"PhantasmalEye"},{"t":26.57,"damage":15,"source":"PhantasmalEye"},{"t":30.5,"damage":37,"source":"PhantasmalSphere"},{"t":56.52,"damage":30,"source":"PhantasmalEye"},{"t":59.7,"damage":111,"source":"PhantasmalDeathray"},{"t":85.5,"damage":60,"source":"PhantasmalDeathray"},{"t":104.32,"damage":22,"source":"PhantasmalEye"},{"t":110.97,"damage":22,"source":"PhantasmalEye"},{"t":120,"damage":33,"source":"PhantasmalSphere"},{"t":136.07,"damage":33,"source":"PhantasmalEye"},{"t":145.15,"damage":66,"source":"PhantasmalDeathray"},{"t":159.23,"damage":33,"source":"PhantasmalSphere"},{"t":163.37,"damage":30,"source":"PhantasmalEye"},{"t":164.38,"damage":22,"source":"PhantasmalEye"},{"t":166.3,"damage":33,"source":"PhantasmalSphere"}],"kit":{}},{"key":"ml_flat_night-offset","frames":10547,"layout":"custom-32d25a9a7663dd78","rows":[[9,84,-12],[21,84,12],[34,64,0]],"hits":9,"result":"victory","hurts":[{"t":15.85,"damage":15,"source":"PhantasmalEye"},{"t":109.85,"damage":51,"source":"PhantasmalDeathray"},{"t":114.8,"damage":48,"source":"PhantasmalDeathray"},{"t":129.87,"damage":39,"source":"PhantasmalEye"},{"t":138.28,"damage":48,"source":"PhantasmalSphere"},{"t":138.95,"damage":57,"source":"PhantasmalDeathray"},{"t":149.78,"damage":40,"source":"PhantasmalEye"},{"t":153.58,"damage":55,"source":"PhantasmalDeathray"},{"t":156.6,"damage":37,"source":"PhantasmalEye"}],"kit":{}}]}];
+const $=id=>document.getElementById(id),raw=new Map(),panel=$('panel'),selector=$('choose');
+const controls=['start','back','forward','first','last','frame','rate'];
+let selected=null,sides=[],clock=0,master=0,limit=0,playing=false,token=0,canPlay=false;
+function loadFrames(k,rows){raw.set(k,rows)}
+function guard(v){canPlay=v;for(const k of controls)$(k).disabled=!v}
+function fail(msg){stop();guard(false);$('error').textContent=msg}
+function data(c){
+ if(raw.has(c.key))return Promise.resolve();
+ return new Promise((resolve,reject)=>{
+  const script=document.createElement('script');script.src='fights/'+c.key+'.js';
+  script.onload=()=>{script.remove();if(raw.get(c.key)?.length===c.frames)resolve();else reject(new Error('状态帧数不一致'))};
+  script.onerror=()=>{script.remove();reject(new Error('逐帧数据未加载'))};
+  document.head.append(script);
+ })
+}
+function stop(){
+ playing=false;for(const s of sides)s.v.pause();$('start').textContent='播放两场'
+}
+function draw(s,i){
+ const q=raw.get(s.c.key)?.[i];if(!q)return;
+ s.node.querySelector('.hp').textContent='生命 '+q[0]+' / '+q[1];
+ s.node.querySelector('.shots').textContent='敌方弹幕 '+q[2]+'　友方 '+q[3];
+ s.node.querySelector('.tick').textContent='帧 '+i+' / '+(s.c.frames-1);
+ s.node.querySelector('.end').hidden=i<s.c.frames-1
+}
+function read(i){
+ clock=Math.max(0,Math.min(i,limit));$('frame').value=clock;
+ $('time').textContent=(clock/60).toFixed(3)+' 秒　·　第 '+clock+' 帧';
+}
+function jump(i){
+ if(!canPlay)return;
+ stop();read(Math.round(i));
+ for(const s of sides){
+  const frame=Math.min(clock,s.c.frames-1);
+  s.v.currentTime=(frame+.25)/60;draw(s,frame);
+ }
+}
+function now(s){return Math.max(0,Math.min(s.c.frames-1,Math.floor(s.v.currentTime*60+.00001)))}
+function animate(ticket){
+ if(!playing||ticket!==token)return;
+ const leader=sides[master],i=now(leader);read(i);
+ for(const s of sides){
+  const target=Math.min(i,s.c.frames-1), actual=now(s);
+  if(s!==leader&&!s.v.seeking&&Math.abs(target-actual)>4){
+   s.v.currentTime=(target+.25)/60
+  }
+  draw(s,actual);
+ }
+ if(leader.v.ended){jump(limit);return}
+ requestAnimationFrame(()=>animate(ticket))
+}
+async function toggle(){
+ if(!canPlay)return;
+ if(playing){jump(now(sides[master]));return}
+ if(clock>=limit)jump(0);
+ const ticket=token;
+ playing=true;$('start').textContent='暂停对齐';
+ try{
+  await Promise.all(sides.filter(s=>clock<s.c.frames-1).map(s=>s.v.play()));
+  if(ticket===token&&playing)animate(ticket)
+ }catch(e){if(playing&&ticket===token&&e.name!=='AbortError')fail('视频播放失败，请查看各自原片。')}
+}
+function attach(c,index){
+ const node=panel.content.firstElementChild.cloneNode(true),v=node.querySelector('video');
+ const label=index?'自定义平台':'官方场地';
+ node.querySelector('h2').textContent=label;
+ const status=({victory:'获胜',death:'阵亡',timeout:'超时',despawn:'离场'})[c.result]||c.result;
+ node.querySelector('.metrics').textContent=status+' · '+(c.frames/60).toFixed(2)+' 秒 · '+(c.hits?'受击 '+c.hits+' 次':'无伤');
+ node.querySelector('.layout').textContent=c.rows.length?'平台高度 / 长度 / 偏移（格）　'+c.rows.map(r=>r.join(' / ')).join('　·　'):'地面，无附加平台';
+ node.querySelector('.solo').href='arena.html?clip='+encodeURIComponent(c.key);
+ node.querySelector('.receipt').href='fights/'+c.key+'.json';
+ node.querySelector('.edit').href='editor.html?scenario='+encodeURIComponent(selected.name)+(index?'&layout='+encodeURIComponent(JSON.stringify({rows:c.rows})):'');
+ v.setAttribute('aria-label',selected.title+' · '+label);v.muted=true;v.playsInline=true;
+ const ready=new Promise((resolve,reject)=>{
+  v.onloadeddata=resolve;v.onerror=()=>reject(new Error('无法读取 '+label+' 录像'));
+ });
+ v.src='fights/'+c.key+'.mp4';v.load();v.playbackRate=Number($('rate').value);
+ $('panes').append(node);
+ return {node,c,v,ready:Promise.all([ready,data(c)])}
+}
+async function choose(idx){
+ const ticket=++token;stop();guard(false);$('error').textContent='';selector.value=idx;
+ for(const s of sides){s.v.removeAttribute('src');s.v.load()}
+ selected=pairs[idx];$('panes').replaceChildren();
+ $('return').href='arena.html?clip='+encodeURIComponent(selected.clips[0].key);
+ document.title=selected.title+' · 场地对比';
+ sides=selected.clips.map(attach);master=Number(sides[1].c.frames>sides[0].c.frames);
+ limit=sides[master].c.frames-1;read(0);$('frame').max=limit;
+ document.querySelectorAll('.rail i').forEach((el,k)=>el.style.width=100*sides[k].c.frames/(limit+1)+'%');
+ const fmt=v=>Array.isArray(v)?v.join('、'):String(v);
+ const rawKit=selected.differences.map(k=>k+'　官方　'+fmt(sides[0].c.kit[k])+'　／　自定义　'+fmt(sides[1].c.kit[k])).join('。');
+ $('warning').textContent=selected.note||(rawKit?'两场初始记录有差异。'+rawKit:'召唤前记录的难度、生命、武器、装备、坐骑和增益一致。');
+ $('inventory').hidden=!selected.note;
+ $('inventory').open=false;
+ $('quantities').textContent=rawKit;
+ try{await Promise.all(sides.map(s=>s.ready));if(ticket!==token)return;guard(true);jump(0)}
+ catch(e){if(ticket===token)fail(e.message)}
+}
+$('start').onclick=toggle;$('frame').oninput=e=>jump(Number(e.target.value));
+$('back').onclick=()=>jump(clock-1);$('forward').onclick=()=>jump(clock+1);
+$('first').onclick=()=>jump(Math.min(...sides.map(s=>s.c.frames))-1);$('last').onclick=()=>jump(limit-299);
+$('rate').onchange=e=>{for(const s of sides)s.v.playbackRate=Number(e.target.value)};
+document.addEventListener('keydown',e=>{
+ if(e.ctrlKey||e.metaKey||e.altKey||e.target.matches('select,input,textarea'))return;
+ if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();jump(clock+(e.key==='ArrowLeft'?-1:1))}
+ if(e.code==='Space'&&!e.target.matches('button,a')){e.preventDefault();toggle()}
+});
+if(pairs.length){
+ $('count').textContent=pairs.length+' 组';
+ pairs.forEach((p,i)=>selector.add(new Option(p.title+(pairs.some(x=>x!==p&&x.name===p.name)?' · '+p.clips[1].layout.slice(-6):''),i)));
+ selector.onchange=()=>choose(Number(selector.value));
+ const key=new URLSearchParams(location.search).get('clip')||'dst_flat_night';
+ choose(Math.max(0,pairs.findIndex(p=>p.clips.some(c=>c.key===key))));
+}else fail('请从本机已导出的录像目录打开双屏回放。');
+</script></body></html>
