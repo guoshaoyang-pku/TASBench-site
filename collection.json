@@ -712,6 +712,89 @@
       }
     },
     {
+      "id": "pvz-pool-endless-peak",
+      "title": "PvZ 泳池无尽 · 八炮 P6 高波 20 波鼎盛渲染",
+      "scope": "独立微环境渲染 · 未入榜 · 仓内确定性微环境可视化渲染 · 非原版客户端",
+      "description": "6×9 泳池八炮高波无尽微环境（pe_endless_peak_20w，100 Hz，seed=42）完整 20 波（含第 10 波旗帜大波与第 20 波最终大波）1:1 复跑渲染：共 653 只僵尸（60 红眼巨人、59 白眼巨人、62 冰车、86 橄榄球、69 小丑、57 扶梯、53 气球、90 海豚、74 铁桶、43 普通），同屏峰值 83 只；8 门玉米炮 32 发双炮齐射 + 寒冰菇×3 / 毁灭菇×2 / 樱桃×3 / 辣椒×3，653/653 零损全歼，用时 152.91 秒（15,291 cs）。仓内确定性微环境可视化渲染 · 非原版客户端。",
+      "track": "pvz",
+      "poster": 9,
+      "frames": [
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_00.png",
+          "sha256": "sha256:c975b2184301757a9e06bea78a6319626f547921e60f23d56a1c67c979d0895a",
+          "text": "开局布防 · 泳池八炮 P6 + 冰瓜/忧郁菇/高坚果/保护伞/地刺王全阵就绪 · 0.00s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_01.png",
+          "sha256": "sha256:c0bcab0544ea335e657d1bfa067b79d80e63ebb3ce83f77beaf1319e741f6f0d",
+          "text": "第 1 波出怪 24 只 · 冰车/红眼/橄榄/海豚/气球全线压境 · C0/C1 双炮升空 · 4.75s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_02.png",
+          "sha256": "sha256:5f0924e82fa72da1f1d7ec1221d1ce5ad55c270f6715b645af16838dd0c9fd3c",
+          "text": "第 1 波同步双炮窗口命中 · BOOM! 1800 × 2 精准覆盖全 6 行 · 5.28s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_03.png",
+          "sha256": "sha256:7477c1c5ca719000beb588aba9a2b826b56352bde7158f0a407dde1caa946678",
+          "text": "第 5 波寒冰菇全屏冻结 4.0s + 樱桃炸弹 + 辣椒焚行联合清场 · 29.45s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_04.png",
+          "sha256": "sha256:05b866fe393a435d3b2020bd5b093a99108ac9dcda613b00410c9c0b05aa1692",
+          "text": "第 7 波中段高压潮 · 33 只同屏 · 陆路冰车冰道蔓延 + 泳池海豚突进 · 45.65s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_05.png",
+          "sha256": "sha256:6e8c5d32b7717991d5b54c8b8cc9bd8010e24156b7b7e10510d589d396f15704",
+          "text": "第 10 波旗帜大波 (Flag 1) 爆发 · 66 只同屏压境 · 红眼/白眼/冰车/气球齐出 · 68.45s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_06.png",
+          "sha256": "sha256:cda2fbd7eb8b74864909bbd40524e565e289a341158f7b358082a6ec024dca2b",
+          "text": "第 10 波旗帜大波毁灭菇紫色冲击波 + 玉米炮协同清场 · 69.30s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_07.png",
+          "sha256": "sha256:28df3a9e0ee4527ed5305575ba8c4bd7395208442a5fd2be9c7ae145330d16fc",
+          "text": "第 13 波寒冰菇二轮全屏控场 + 樱桃炸弹 + 辣椒整行焚烧 · 87.12s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_08.png",
+          "sha256": "sha256:ad61b4c6098e3554f436d71d3fcb1172c9740f5604d8beaf131812ed7f318047",
+          "text": "第 17 波后段红眼巨人集群 · 57 只同屏推进 · C0/C1 双炮弹道俯冲拦截 · 115.35s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_09.png",
+          "sha256": "sha256:b424fea8c9017300320abd72d9ee7f7fc4c00a63b2bf89ff5af96f4aa67ae9fd",
+          "text": "第 20 波最终大波 (Final Huge Wave) 峰值 83 只同屏 · 全 6 路高波鼎盛尸潮 · 137.90s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_10.png",
+          "sha256": "sha256:eff9436b17ba4467b19b07c082793360c25cbdc273e5c6bd5bff18920759b674",
+          "text": "第 20 波全火力决战 · 寒冰冻结 + 双炮齐爆 + 毁灭菇 + 樱桃 + 辣椒清屏 · 138.95s"
+        },
+        {
+          "path": "gallery/pvz-pool-endless-peak/frame_11.png",
+          "sha256": "sha256:f01fbba28ec478203a23916e21f2492bc78b18ae48fd65ca3d106ac6b8f402f9",
+          "text": "20 波高波无尽零损通关 · 653/653 全歼 · 0 植物损失 · 152.91s"
+        }
+      ],
+      "evidence": {
+        "path": "gallery/pvz-pool-endless-peak/evidence.json",
+        "sha256": "sha256:d6b501353994cb133862094a29557b202bbce7b64990d2caf49c9baba3c3c990"
+      },
+      "movie": {
+        "path": "gallery/pvz-pool-endless-peak/pvz-pool-endless-peak.mp4",
+        "sha256": "sha256:1ee3304c467cfa81080eb06a67ab22244a50497dfa2019d6db0081cf34779194",
+        "frames": 631,
+        "fps": 25,
+        "width": 1280,
+        "height": 720,
+        "text": "无声加速渲染（25 fps，631 帧，25.24 秒，2930.8 KB；每帧推进 25 cs，约 6.25× 加速）。呈现 20 波 653 只僵尸高波鼎盛尸潮（同屏峰值 83 只）、泳池八炮 P6 同步双炮抛物线、冰车冰道、寒冰菇全屏冻结与毁灭菇大波清屏。仓内确定性微环境可视化渲染 · 非原版客户端。"
+      }
+    },
+    {
       "id": "pvz-pool-p6-render",
       "title": "PvZ 泳池无尽 · 六炮 P6 战术渲染",
       "scope": "独立微环境渲染 · 未入榜 · 仓内确定性微环境可视化渲染 · 非原版客户端",

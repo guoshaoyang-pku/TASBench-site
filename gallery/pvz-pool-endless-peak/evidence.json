@@ -1,0 +1,554 @@
+{
+  "schema_version": "1.0",
+  "id": "pvz-pool-endless-peak",
+  "disclaimer": "仓内确定性微环境可视化渲染 · 非原版客户端",
+  "renderer": {
+    "engine": "Pillow 2x-supersampled original 2D vector tactical battlefield",
+    "script": "render_pvz_peak.py",
+    "copyright_assets": "none (100% procedural original silhouettes)",
+    "resolution": [
+      1280,
+      720
+    ],
+    "sample_step_ticks": 25,
+    "end_hold_frames": 18
+  },
+  "source_run": {
+    "path": "submissions/runs/pvz_rhythm_pe_endless_peak_20w__timing_search_seed42.json",
+    "run_sha256": "sha256:1ef6c1a528e98098a07ab834209abac33bd9c1c185db753c7b7c397f5a1c9685",
+    "env_module": "harness/envs/pvz_rhythm_micro.py",
+    "level_id": "pe_endless_peak_20w",
+    "agent_id": "timing_search",
+    "rng_seed": 42,
+    "tick_rate_hz": 100,
+    "total_ticks": 15291,
+    "action_count": 43,
+    "determinism_hash": "sha256:7e5e86c5c968338674120e9ed83140cbaa14d178acd8e2541a283f4bfb35bdf9",
+    "observed_determinism_hash": "sha256:7e5e86c5c968338674120e9ed83140cbaa14d178acd8e2541a283f4bfb35bdf9",
+    "summary": {
+      "level_id": "pe_endless_peak_20w",
+      "rhythm_label": "P6/8-Cob",
+      "proposition_ids": [
+        "prop_pe_8_cob",
+        "prop_rhythm_p6_p5_p4",
+        "prop_peak_endless_20w",
+        "prop_zero_loss"
+      ],
+      "won": true,
+      "zero_loss": true,
+      "tick_cs": 15291,
+      "kills": 653,
+      "total_spawned": 653,
+      "window_hits": 39,
+      "sun_remaining": 1350,
+      "sun_spent": 1675,
+      "cob_shots": 32,
+      "ice_activations": 3,
+      "instant_uses": 11,
+      "plants_lost": 0,
+      "lawnmowers_lost": 0,
+      "score": 23180.0,
+      "solver_meta": {
+        "impact_offset_cs": 100,
+        "ice_lead_offset_cs": 70,
+        "col_aim": 7.4,
+        "candidates_evaluated": 12
+      }
+    }
+  },
+  "peak_endless_telemetry": {
+    "waves": 20,
+    "flag_waves": [
+      10,
+      20
+    ],
+    "total_zombies": 653,
+    "peak_simultaneous_on_board": 83,
+    "peak_simultaneous_tick_cs": 13756,
+    "peak_simultaneous_wave": 20,
+    "zombies_by_type": {
+      "giga_gargantuar": 60,
+      "gargantuar": 59,
+      "zomboni": 62,
+      "football": 86,
+      "jack_in_box": 69,
+      "ladder": 57,
+      "balloon": 53,
+      "dolphin": 90,
+      "bucket": 74,
+      "normal": 43
+    },
+    "zombies_by_wave": [
+      {
+        "wave": 1,
+        "spawn_tick_cs": 420,
+        "is_flag": false,
+        "total": 24,
+        "peak_live_on_board": 24,
+        "by_type": {
+          "giga_gargantuar": 1,
+          "gargantuar": 2,
+          "zomboni": 2,
+          "football": 3,
+          "jack_in_box": 2,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 2,
+        "spawn_tick_cs": 1021,
+        "is_flag": false,
+        "total": 24,
+        "peak_live_on_board": 27,
+        "by_type": {
+          "giga_gargantuar": 1,
+          "gargantuar": 2,
+          "zomboni": 2,
+          "football": 3,
+          "jack_in_box": 2,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 3,
+        "spawn_tick_cs": 1622,
+        "is_flag": false,
+        "total": 24,
+        "peak_live_on_board": 28,
+        "by_type": {
+          "giga_gargantuar": 1,
+          "gargantuar": 2,
+          "zomboni": 2,
+          "football": 3,
+          "jack_in_box": 2,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 4,
+        "spawn_tick_cs": 2223,
+        "is_flag": false,
+        "total": 24,
+        "peak_live_on_board": 28,
+        "by_type": {
+          "giga_gargantuar": 1,
+          "gargantuar": 2,
+          "zomboni": 2,
+          "football": 3,
+          "jack_in_box": 2,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 5,
+        "spawn_tick_cs": 2824,
+        "is_flag": false,
+        "total": 28,
+        "peak_live_on_board": 32,
+        "by_type": {
+          "giga_gargantuar": 2,
+          "gargantuar": 2,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 6,
+        "spawn_tick_cs": 3904,
+        "is_flag": false,
+        "total": 28,
+        "peak_live_on_board": 30,
+        "by_type": {
+          "giga_gargantuar": 2,
+          "gargantuar": 2,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 7,
+        "spawn_tick_cs": 4505,
+        "is_flag": false,
+        "total": 28,
+        "peak_live_on_board": 33,
+        "by_type": {
+          "giga_gargantuar": 2,
+          "gargantuar": 2,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 8,
+        "spawn_tick_cs": 5106,
+        "is_flag": false,
+        "total": 28,
+        "peak_live_on_board": 34,
+        "by_type": {
+          "giga_gargantuar": 2,
+          "gargantuar": 2,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 9,
+        "spawn_tick_cs": 5707,
+        "is_flag": false,
+        "total": 28,
+        "peak_live_on_board": 34,
+        "by_type": {
+          "giga_gargantuar": 2,
+          "gargantuar": 2,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 2,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 4,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 10,
+        "spawn_tick_cs": 6787,
+        "is_flag": true,
+        "total": 60,
+        "peak_live_on_board": 66,
+        "by_type": {
+          "giga_gargantuar": 6,
+          "gargantuar": 6,
+          "zomboni": 6,
+          "football": 8,
+          "jack_in_box": 6,
+          "ladder": 6,
+          "balloon": 6,
+          "dolphin": 8,
+          "bucket": 5,
+          "normal": 3
+        }
+      },
+      {
+        "wave": 11,
+        "spawn_tick_cs": 7388,
+        "is_flag": false,
+        "total": 30,
+        "peak_live_on_board": 49,
+        "by_type": {
+          "giga_gargantuar": 3,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 3,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 12,
+        "spawn_tick_cs": 7989,
+        "is_flag": false,
+        "total": 30,
+        "peak_live_on_board": 47,
+        "by_type": {
+          "giga_gargantuar": 3,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 3,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 13,
+        "spawn_tick_cs": 8590,
+        "is_flag": false,
+        "total": 30,
+        "peak_live_on_board": 39,
+        "by_type": {
+          "giga_gargantuar": 3,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 3,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 14,
+        "spawn_tick_cs": 9670,
+        "is_flag": false,
+        "total": 30,
+        "peak_live_on_board": 36,
+        "by_type": {
+          "giga_gargantuar": 3,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 3,
+          "ladder": 3,
+          "balloon": 2,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 15,
+        "spawn_tick_cs": 10271,
+        "is_flag": false,
+        "total": 33,
+        "peak_live_on_board": 39,
+        "by_type": {
+          "giga_gargantuar": 4,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 4,
+          "ladder": 3,
+          "balloon": 3,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 16,
+        "spawn_tick_cs": 10872,
+        "is_flag": false,
+        "total": 33,
+        "peak_live_on_board": 43,
+        "by_type": {
+          "giga_gargantuar": 4,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 4,
+          "ladder": 3,
+          "balloon": 3,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 17,
+        "spawn_tick_cs": 11473,
+        "is_flag": false,
+        "total": 33,
+        "peak_live_on_board": 57,
+        "by_type": {
+          "giga_gargantuar": 4,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 4,
+          "ladder": 3,
+          "balloon": 3,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 18,
+        "spawn_tick_cs": 12074,
+        "is_flag": false,
+        "total": 33,
+        "peak_live_on_board": 44,
+        "by_type": {
+          "giga_gargantuar": 4,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 4,
+          "ladder": 3,
+          "balloon": 3,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 19,
+        "spawn_tick_cs": 12675,
+        "is_flag": false,
+        "total": 33,
+        "peak_live_on_board": 44,
+        "by_type": {
+          "giga_gargantuar": 4,
+          "gargantuar": 3,
+          "zomboni": 3,
+          "football": 4,
+          "jack_in_box": 4,
+          "ladder": 3,
+          "balloon": 3,
+          "dolphin": 4,
+          "bucket": 3,
+          "normal": 2
+        }
+      },
+      {
+        "wave": 20,
+        "spawn_tick_cs": 13755,
+        "is_flag": true,
+        "total": 72,
+        "peak_live_on_board": 83,
+        "by_type": {
+          "giga_gargantuar": 8,
+          "gargantuar": 8,
+          "zomboni": 6,
+          "football": 10,
+          "jack_in_box": 8,
+          "ladder": 6,
+          "balloon": 6,
+          "dolphin": 10,
+          "bucket": 6,
+          "normal": 4
+        }
+      }
+    ]
+  },
+  "movie": {
+    "path": "gallery/pvz-pool-endless-peak/pvz-pool-endless-peak.mp4",
+    "sha256": "sha256:1ee3304c467cfa81080eb06a67ab22244a50497dfa2019d6db0081cf34779194",
+    "frames": 631,
+    "fps": 25.0,
+    "width": 1280,
+    "height": 720,
+    "duration_s": 25.24,
+    "size_bytes": 3001105,
+    "audio_streams": 0,
+    "pix_fmt": "yuv420p",
+    "codec_name": "h264",
+    "moov_before_mdat": true,
+    "moov_offset": 32,
+    "mdat_offset": 8422,
+    "ffmpeg_decode_ok": true
+  },
+  "stills": [
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_00.png",
+      "sha256": "sha256:c975b2184301757a9e06bea78a6319626f547921e60f23d56a1c67c979d0895a",
+      "text": "开局布防 · 泳池八炮 P6 + 冰瓜/忧郁菇/高坚果/保护伞/地刺王全阵就绪 · 0.00s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_01.png",
+      "sha256": "sha256:c0bcab0544ea335e657d1bfa067b79d80e63ebb3ce83f77beaf1319e741f6f0d",
+      "text": "第 1 波出怪 24 只 · 冰车/红眼/橄榄/海豚/气球全线压境 · C0/C1 双炮升空 · 4.75s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_02.png",
+      "sha256": "sha256:5f0924e82fa72da1f1d7ec1221d1ce5ad55c270f6715b645af16838dd0c9fd3c",
+      "text": "第 1 波同步双炮窗口命中 · BOOM! 1800 × 2 精准覆盖全 6 行 · 5.28s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_03.png",
+      "sha256": "sha256:7477c1c5ca719000beb588aba9a2b826b56352bde7158f0a407dde1caa946678",
+      "text": "第 5 波寒冰菇全屏冻结 4.0s + 樱桃炸弹 + 辣椒焚行联合清场 · 29.45s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_04.png",
+      "sha256": "sha256:05b866fe393a435d3b2020bd5b093a99108ac9dcda613b00410c9c0b05aa1692",
+      "text": "第 7 波中段高压潮 · 33 只同屏 · 陆路冰车冰道蔓延 + 泳池海豚突进 · 45.65s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_05.png",
+      "sha256": "sha256:6e8c5d32b7717991d5b54c8b8cc9bd8010e24156b7b7e10510d589d396f15704",
+      "text": "第 10 波旗帜大波 (Flag 1) 爆发 · 66 只同屏压境 · 红眼/白眼/冰车/气球齐出 · 68.45s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_06.png",
+      "sha256": "sha256:cda2fbd7eb8b74864909bbd40524e565e289a341158f7b358082a6ec024dca2b",
+      "text": "第 10 波旗帜大波毁灭菇紫色冲击波 + 玉米炮协同清场 · 69.30s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_07.png",
+      "sha256": "sha256:28df3a9e0ee4527ed5305575ba8c4bd7395208442a5fd2be9c7ae145330d16fc",
+      "text": "第 13 波寒冰菇二轮全屏控场 + 樱桃炸弹 + 辣椒整行焚烧 · 87.12s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_08.png",
+      "sha256": "sha256:ad61b4c6098e3554f436d71d3fcb1172c9740f5604d8beaf131812ed7f318047",
+      "text": "第 17 波后段红眼巨人集群 · 57 只同屏推进 · C0/C1 双炮弹道俯冲拦截 · 115.35s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_09.png",
+      "sha256": "sha256:b424fea8c9017300320abd72d9ee7f7fc4c00a63b2bf89ff5af96f4aa67ae9fd",
+      "text": "第 20 波最终大波 (Final Huge Wave) 峰值 83 只同屏 · 全 6 路高波鼎盛尸潮 · 137.90s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_10.png",
+      "sha256": "sha256:eff9436b17ba4467b19b07c082793360c25cbdc273e5c6bd5bff18920759b674",
+      "text": "第 20 波全火力决战 · 寒冰冻结 + 双炮齐爆 + 毁灭菇 + 樱桃 + 辣椒清屏 · 138.95s"
+    },
+    {
+      "path": "gallery/pvz-pool-endless-peak/frame_11.png",
+      "sha256": "sha256:f01fbba28ec478203a23916e21f2492bc78b18ae48fd65ca3d106ac6b8f402f9",
+      "text": "20 波高波无尽零损通关 · 653/653 全歼 · 0 植物损失 · 152.91s"
+    }
+  ],
+  "dual_run_determinism_proof": {
+    "verified": true,
+    "run1_determinism_hash": "sha256:7e5e86c5c968338674120e9ed83140cbaa14d178acd8e2541a283f4bfb35bdf9",
+    "run2_determinism_hash": "sha256:7e5e86c5c968338674120e9ed83140cbaa14d178acd8e2541a283f4bfb35bdf9",
+    "matches_archived_determinism_hash": true,
+    "run1_raw_frames_sha256": "sha256:9e8b8abb88e247ecd831e0d0acdac85f97764fe2d62d6aef1914afcf34f58f1a",
+    "run2_raw_frames_sha256": "sha256:9e8b8abb88e247ecd831e0d0acdac85f97764fe2d62d6aef1914afcf34f58f1a",
+    "pre_encode_frames_byte_identical": true,
+    "stills_count": 12,
+    "stills_byte_identical": true
+  }
+}
