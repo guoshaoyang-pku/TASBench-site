@@ -1,0 +1,240 @@
+{
+  "key": "tw_flat_night",
+  "title": "双子魔眼",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "twins",
+    "max_duration_seconds": 480,
+    "name": "tw_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 120,
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "tw_flat_night",
+      "layout_id": "official-v2-813bb8429bc1d27f"
+    }
+  },
+  "result": {
+    "scenario": "tw_flat_night",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "tw_flat_night",
+      "layout_id": "official-v2-813bb8429bc1d27f",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "AdamantiteMask",
+        "AdamantiteBreastplate",
+        "AdamantiteLeggings",
+        "FairyWings",
+        "FrostsparkBoots",
+        "LuckyHorseshoe",
+        "MagicQuiver",
+        "RangerEmblem"
+      ],
+      "Weapons": [
+        "DaedalusStormbow × 1",
+        "GreaterHealingPotion × 15",
+        "CursedArrow × 999",
+        "HolyArrow × 999"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Regeneration",
+        "Swiftness",
+        "Archery",
+        "Wrath",
+        "Endurance",
+        "Calm",
+        "Campfire",
+        "HeartLamp",
+        "WellFed",
+        "Lifeforce"
+      ],
+      "BaseHealth": 400,
+      "MaxHealth": 480,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 401,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 4592,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "twins",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 76.53,
+    "hits": 7,
+    "damage_taken": 203,
+    "boss_hp_frac": 0,
+    "plan": "Twins",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "tw_flat_night.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 113.26590192317963,
+    "samples": 2319,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 59585
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "tw_flat_night",
+    "result": "victory",
+    "video": "tw_flat_night.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 4592,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 30.93,
+        "damage": 27,
+        "source": "Spazmatism"
+      },
+      {
+        "t": 48.18,
+        "damage": 29,
+        "source": "Spazmatism"
+      },
+      {
+        "t": 65.33,
+        "damage": 18,
+        "source": "Spazmatism"
+      },
+      {
+        "t": 74,
+        "damage": 27,
+        "source": "EyeFire"
+      },
+      {
+        "t": 74.68,
+        "damage": 40,
+        "source": "EyeFire"
+      },
+      {
+        "t": 75.43,
+        "damage": 33,
+        "source": "EyeFire"
+      },
+      {
+        "t": 76.1,
+        "damage": 29,
+        "source": "EyeFire"
+      }
+    ],
+    "frames": 4592,
+    "drawn_frames": 4592,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 76.53,
+    "wall_seconds": 92.18,
+    "realtime_factor": 0.83,
+    "readback_ms_per_frame": 3.62,
+    "unfocused_ticks": 4592,
+    "minimized_ticks": 0,
+    "hidden_ticks": 4592,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "4592",
+    "decoded_frames": 4592
+  },
+  "poster_frame": 915,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 4592
+  },
+  "sha256": {
+    "tw_flat_night.mp4": "980ed530cedcb7b738dd77174bb51edb976c72128019853f74ecd7298646ac41",
+    "tw_flat_night.png": "7394892da9e3999a04754ee27f0042e996561a985b024f1dd6f34d031920991b",
+    "tw_flat_night.jsonl": "2e297e46a65bd688a77005014b480de2ff1bb90368395228581616456f905a99",
+    "tw_flat_night.js": "f3157272c5ce0df59a024740b590f08c939a04eb607627ffaa45b2a5e77facd5"
+  },
+  "batch": "frameB",
+  "client": "c9",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

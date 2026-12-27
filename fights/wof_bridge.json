@@ -1,0 +1,191 @@
+{
+  "key": "wof_bridge",
+  "title": "血肉墙",
+  "job": {
+    "arena": "bridge",
+    "biome": "underworld",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "wall_of_flesh",
+    "max_duration_seconds": 480,
+    "name": "wof_bridge",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 840,
+      "rows": [
+        [
+          6,
+          840,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "wof_bridge",
+      "layout_id": "official-v2-9519a8b5bfa1335d"
+    }
+  },
+  "result": {
+    "scenario": "wof_bridge",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          6,
+          840,
+          0
+        ]
+      ],
+      "width": 840,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "wof_bridge",
+      "layout_id": "official-v2-9519a8b5bfa1335d",
+      "SiteX": 2100,
+      "SiteY": 1100,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "NecroHelmet",
+        "NecroBreastplate",
+        "NecroGreaves",
+        "HermesBoots",
+        "CloudinaBalloon",
+        "Aglet",
+        "AnkletoftheWind",
+        "LuckyHorseshoe"
+      ],
+      "Weapons": [
+        "PhoenixBlaster × 1",
+        "HealingPotion × 10",
+        "MeteorShot × 999",
+        "MeteorShot × 999"
+      ],
+      "Buffs": [
+        "ObsidianSkin",
+        "WaterWalking",
+        "Swiftness",
+        "Ironskin",
+        "Regeneration",
+        "Wrath",
+        "Calm"
+      ],
+      "BaseHealth": 400,
+      "MaxHealth": 400,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 400,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 2601,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "wall_of_flesh",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 43.35,
+    "hits": 1,
+    "damage_taken": 18,
+    "boss_hp_frac": 0,
+    "plan": "WallOfFlesh",
+    "loadout": "stage_default",
+    "speedup": 0.9,
+    "state": "wof_bridge.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 60.69743299484253,
+    "samples": 1289,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 68233
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "wof_bridge",
+    "result": "victory",
+    "video": "wof_bridge.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 2601,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 41.12,
+        "damage": 18,
+        "source": "EyeLaser"
+      }
+    ],
+    "frames": 2601,
+    "drawn_frames": 2601,
+    "camera_pixels": [
+      608,
+      -352
+    ],
+    "framed_draws": 2601,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 43.35,
+    "wall_seconds": 44.53,
+    "realtime_factor": 0.974,
+    "readback_ms_per_frame": 2.63,
+    "unfocused_ticks": 2601,
+    "minimized_ticks": 0,
+    "hidden_ticks": 2601,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "2601",
+    "decoded_frames": 2601
+  },
+  "poster_frame": 1734,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 2601
+  },
+  "sha256": {
+    "wof_bridge.mp4": "1a9c17283394c4521debe9e81d805dc07b62676da124180a09a44acf7d4b6759",
+    "wof_bridge.png": "1cf639d3c46817112871efcb67be5e5f379da8d88497fcb585042b7a278018fc",
+    "wof_bridge.jsonl": "91530298d72fcd6363caa0fd2d69203f4554b9cd0485b0888eb284c273e848ef",
+    "wof_bridge.js": "2edab407e9baaec59e05c6b71e65007d736bad129159e1f3914db08d067a06b0"
+  },
+  "batch": "camera1",
+  "client": "c0",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

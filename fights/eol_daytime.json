@@ -1,0 +1,196 @@
+{
+  "key": "eol_daytime",
+  "title": "光之女皇 · 昼",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "hallow",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "empress_of_light",
+    "max_duration_seconds": 300,
+    "name": "eol_daytime",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 260,
+      "rows": [
+        [
+          9,
+          260,
+          0
+        ],
+        [
+          18,
+          260,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "eol_daytime",
+      "terrain": "hallow-canopy",
+      "layout_id": "official-v2-31380211965dabb4"
+    }
+  },
+  "result": {
+    "scenario": "eol_daytime",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          9,
+          260,
+          0
+        ],
+        [
+          18,
+          260,
+          0
+        ]
+      ],
+      "width": 260,
+      "world": "air-v2",
+      "terrain": "hallow-canopy",
+      "scene": "eol_daytime",
+      "layout_id": "official-v2-31380211965dabb4",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "ShroomiteHelmet",
+        "ShroomiteBreastplate",
+        "ShroomiteLeggings",
+        "AnkhShield",
+        "SniperScope",
+        "DestroyerEmblem",
+        "CelestialStone",
+        "RangerEmblem",
+        "CosmicCarKey"
+      ],
+      "Weapons": [
+        "ChainGun × 1",
+        "GreaterHealingPotion × 30",
+        "IchorBullet × 9999"
+      ],
+      "Buffs": [
+        "UFOMount",
+        "Ironskin",
+        "Regeneration",
+        "Endurance",
+        "Lifeforce",
+        "Wrath",
+        "Rage",
+        "AmmoReservation",
+        "Campfire",
+        "HeartLamp",
+        "Swiftness",
+        "WellFed"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": 7,
+      "StartingHealth": 502,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 4616,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "empress_of_light",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 76.93,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "EmpressOfLight",
+    "loadout": "stage_default",
+    "speedup": 0.9,
+    "state": "eol_daytime.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 103.17093205451965,
+    "samples": 2167,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 61237
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "eol_daytime",
+    "result": "victory",
+    "video": "eol_daytime.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 4616,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 4616,
+    "drawn_frames": 4616,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 76.93,
+    "wall_seconds": 85.74,
+    "realtime_factor": 0.897,
+    "readback_ms_per_frame": 2.72,
+    "unfocused_ticks": 4616,
+    "minimized_ticks": 0,
+    "hidden_ticks": 4616,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "4616",
+    "decoded_frames": 4616
+  },
+  "poster_frame": 2940,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 4616
+  },
+  "sha256": {
+    "eol_daytime.mp4": "36688724e767d33826ca1d91b8208322c81eaf19b5e2f70533dc9b672a93f54f",
+    "eol_daytime.png": "673088ac0877699c5f81eb5f96f7819cd1292e9dda21d0fb891d458edf37d171",
+    "eol_daytime.jsonl": "d5f4c5563840fd101387f098935c011b648e90fc6701d2457f497090b5916bda",
+    "eol_daytime.js": "ddbe866bd01a9dcc58fd6471f115326bb5036f058860e8b2710dbab8a7a6f184"
+  },
+  "batch": "frameLight",
+  "client": "c1",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

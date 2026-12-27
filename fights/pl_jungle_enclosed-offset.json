@@ -1,0 +1,209 @@
+{
+  "key": "pl_jungle_enclosed-offset",
+  "title": "世纪之花",
+  "job": {
+    "arena": "enclosed",
+    "biome": "underground_jungle",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "plantera",
+    "max_duration_seconds": 480,
+    "name": "pl_jungle_enclosed",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 190,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "pl_jungle_enclosed",
+      "layout_id": "custom-9d34d7fa63a89ae4"
+    }
+  },
+  "result": {
+    "scenario": "pl_jungle_enclosed",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 190,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "pl_jungle_enclosed",
+      "layout_id": "custom-9d34d7fa63a89ae4",
+      "SiteX": 2100,
+      "SiteY": 700,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "HallowedHelmet",
+        "HallowedPlateMail",
+        "HallowedGreaves",
+        "FrostsparkBoots",
+        "FlameWings",
+        "AvengerEmblem",
+        "RangerEmblem",
+        "CharmofMyths"
+      ],
+      "Weapons": [
+        "Megashark × 1",
+        "GreaterHealingPotion × 10",
+        "ChlorophyteBullet × 9998",
+        "ChlorophyteBullet × 9999"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Regeneration",
+        "Swiftness",
+        "Endurance",
+        "Wrath",
+        "Rage",
+        "Lifeforce",
+        "AmmoReservation",
+        "Campfire",
+        "HeartLamp",
+        "WellFed"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 502,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 4876,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "plantera",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 81.27,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "Plantera",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "pl_jungle_enclosed-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 124.36662304401398,
+    "samples": 2618,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 21880
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "pl_jungle_enclosed",
+    "result": "victory",
+    "video": "pl_jungle_enclosed-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 4876,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 4876,
+    "drawn_frames": 4876,
+    "camera_pixels": [
+      0,
+      0
+    ],
+    "framed_draws": 0,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 81.27,
+    "wall_seconds": 105.07,
+    "realtime_factor": 0.773,
+    "readback_ms_per_frame": 3.14,
+    "unfocused_ticks": 4876,
+    "minimized_ticks": 0,
+    "hidden_ticks": 4876,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "4876",
+    "decoded_frames": 4876
+  },
+  "poster_frame": 1698,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 4876
+  },
+  "sha256": {
+    "pl_jungle_enclosed-offset.mp4": "8c8a4c9df3faa014b29fbc312778170335969d8f0d7e72123e7543b676b53766",
+    "pl_jungle_enclosed-offset.png": "e89da847dcdf22f45ecabb8a5f0e49612e2f5fc2576de06938cec48dc35a443e",
+    "pl_jungle_enclosed-offset.jsonl": "5a813e314802025877841fc6918981eeaeb5bfe9575e953379eb65a02eb30f2d",
+    "pl_jungle_enclosed-offset.js": "b0012377251dc9cf46dfd7095d549c2d7f01e673c0ad614e612c92d10b73b51d"
+  },
+  "batch": "framePairs",
+  "client": "c7",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

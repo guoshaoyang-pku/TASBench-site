@@ -1,0 +1,302 @@
+{
+  "key": "dst_flat_night-offset",
+  "title": "毁灭者",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "destroyer",
+    "max_duration_seconds": 480,
+    "name": "dst_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 150,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "dst_flat_night",
+      "terrain": "substrate",
+      "layout_id": "custom-0fbd5cd0311bfbf4"
+    }
+  },
+  "result": {
+    "scenario": "dst_flat_night",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 150,
+      "world": "air-v2",
+      "terrain": "substrate",
+      "scene": "dst_flat_night",
+      "layout_id": "custom-0fbd5cd0311bfbf4",
+      "SiteX": 1600,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "AdamantiteMask",
+        "AdamantiteBreastplate",
+        "AdamantiteLeggings",
+        "FairyWings",
+        "FrostsparkBoots",
+        "LuckyHorseshoe",
+        "MagicQuiver",
+        "RangerEmblem"
+      ],
+      "Weapons": [
+        "DaedalusStormbow × 1",
+        "AdamantiteRepeater × 1",
+        "GreaterHealingPotion × 15",
+        "JestersArrow × 999",
+        "HolyArrow × 999"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Regeneration",
+        "Swiftness",
+        "Archery",
+        "Wrath",
+        "Endurance",
+        "Calm",
+        "Campfire",
+        "HeartLamp",
+        "WellFed",
+        "Lifeforce"
+      ],
+      "BaseHealth": 400,
+      "MaxHealth": 480,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 401,
+      "SetupSpawns": 0,
+      "MaxWormParts": 82,
+      "FightTicks": 4406,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "destroyer",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 73.43,
+    "hits": 18,
+    "damage_taken": 327,
+    "boss_hp_frac": 0,
+    "plan": "Destroyer",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "dst_flat_night-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 105.32475900650024,
+    "samples": 2216,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 79245
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "dst_flat_night",
+    "result": "victory",
+    "video": "dst_flat_night-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 4406,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 16.55,
+        "damage": 18,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 17.35,
+        "damage": 15,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 18.65,
+        "damage": 15,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 38.32,
+        "damage": 24,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 39.15,
+        "damage": 15,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 40.23,
+        "damage": 13,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 50.68,
+        "damage": 22,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 51.55,
+        "damage": 22,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 52.22,
+        "damage": 22,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 52.93,
+        "damage": 17,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 53.65,
+        "damage": 18,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 55.1,
+        "damage": 18,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 58.18,
+        "damage": 15,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 69.55,
+        "damage": 18,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 70.75,
+        "damage": 22,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 71.52,
+        "damage": 20,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 72.47,
+        "damage": 18,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 73.25,
+        "damage": 15,
+        "source": "DeathLaser"
+      }
+    ],
+    "frames": 4406,
+    "drawn_frames": 4406,
+    "camera_pixels": [
+      0,
+      352
+    ],
+    "framed_draws": 4406,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 73.43,
+    "wall_seconds": 88.04,
+    "realtime_factor": 0.834,
+    "readback_ms_per_frame": 3.39,
+    "unfocused_ticks": 4406,
+    "minimized_ticks": 0,
+    "hidden_ticks": 4406,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "4406",
+    "decoded_frames": 4406
+  },
+  "poster_frame": 732,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 4406
+  },
+  "sha256": {
+    "dst_flat_night-offset.mp4": "a0c89f3296a7eefb0cc441d6e4f236e6d6f8681145b7e7df610ae0f90c49f048",
+    "dst_flat_night-offset.png": "bc8d85ad2ef978c2a5d5de4a32980c6b9d863e8ccb7924d4f1d52d558f32a529",
+    "dst_flat_night-offset.jsonl": "426ef2030bf68fffa153f24ce777ddc3ade4c845609b3b8837b486d9831d62cd",
+    "dst_flat_night-offset.js": "403abf866c9646aa85aa9459db067f3010a8c89e3c523ceda79c6f34724f30fb"
+  },
+  "batch": "frameBridge",
+  "client": "c2",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

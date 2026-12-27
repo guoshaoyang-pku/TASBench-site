@@ -1,0 +1,206 @@
+{
+  "key": "ks_flat_day-offset",
+  "title": "史莱姆王",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "king_slime",
+    "max_duration_seconds": 240,
+    "name": "ks_flat_day",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 180,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "ks_flat_day",
+      "layout_id": "custom-fecba6be716a7d4c"
+    }
+  },
+  "result": {
+    "scenario": "ks_flat_day",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 180,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "ks_flat_day",
+      "layout_id": "custom-fecba6be716a7d4c",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "PlatinumHelmet",
+        "PlatinumChainmail",
+        "PlatinumGreaves",
+        "HermesBoots",
+        "CloudinaBottle",
+        "ShinyRedBalloon",
+        "LuckyHorseshoe",
+        "BandofRegeneration"
+      ],
+      "Weapons": [
+        "Minishark × 1",
+        "SilverBullet × 999",
+        "LesserHealingPotion × 5"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Swiftness",
+        "Regeneration"
+      ],
+      "BaseHealth": 200,
+      "MaxHealth": 200,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 200,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 2204,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "king_slime",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 36.73,
+    "hits": 1,
+    "damage_taken": 32,
+    "boss_hp_frac": 0,
+    "plan": "KingSlime",
+    "loadout": "stage_default",
+    "speedup": 0.9,
+    "state": "ks_flat_day-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 55.910829067230225,
+    "samples": 1180,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 11761
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "ks_flat_day",
+    "result": "victory",
+    "video": "ks_flat_day-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 2204,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 30.18,
+        "damage": 32,
+        "source": "King Slime"
+      }
+    ],
+    "frames": 2204,
+    "drawn_frames": 2204,
+    "camera_pixels": [
+      0,
+      0
+    ],
+    "framed_draws": 0,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 36.73,
+    "wall_seconds": 40.11,
+    "realtime_factor": 0.916,
+    "readback_ms_per_frame": 2.53,
+    "unfocused_ticks": 2204,
+    "minimized_ticks": 0,
+    "hidden_ticks": 2204,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "2204",
+    "decoded_frames": 2204
+  },
+  "poster_frame": 1102,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 2204
+  },
+  "sha256": {
+    "ks_flat_day-offset.mp4": "26dbecb6e2450a513bfff82ff9673bbb4991984dfda8e6970e16c13747c63e98",
+    "ks_flat_day-offset.png": "0bb722b342a1d2d817f265bf21dcf64412ceee0c156d1e69c6c25c582cd0aea0",
+    "ks_flat_day-offset.jsonl": "cab9872150bb2fecee502d9195774724a8b8a78a5dc2c6e280bda854638bf04d",
+    "ks_flat_day-offset.js": "f6375c60a8b8f51919c865c8acdb5be47f7dd291229c8925308d1bafcfee7148"
+  },
+  "batch": "framePairs",
+  "client": "c0",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

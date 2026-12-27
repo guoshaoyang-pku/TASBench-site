@@ -1,0 +1,195 @@
+{
+  "key": "dc_snow_flat_night",
+  "title": "独眼巨鹿",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "snow",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "deerclops",
+    "max_duration_seconds": 360,
+    "name": "dc_snow_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 120,
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "dc_snow_flat_night",
+      "layout_id": "official-v2-2f20e4bcbce2a3fd"
+    }
+  },
+  "result": {
+    "scenario": "dc_snow_flat_night",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "dc_snow_flat_night",
+      "layout_id": "official-v2-2f20e4bcbce2a3fd",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "FossilHelm",
+        "FossilShirt",
+        "FossilPants",
+        "HermesBoots",
+        "CloudinaBottle",
+        "ShinyRedBalloon",
+        "LuckyHorseshoe",
+        "AnkletoftheWind"
+      ],
+      "Weapons": [
+        "MoltenFury × 1",
+        "HellfireArrow × 998"
+      ],
+      "Buffs": [
+        "Swiftness",
+        "Ironskin",
+        "Archery",
+        "Regeneration"
+      ],
+      "BaseHealth": 400,
+      "MaxHealth": 400,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 400,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 3243,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "deerclops",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 54.05,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "Deerclops",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "dc_snow_flat_night.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 83.31281197071075,
+    "samples": 1747,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 57204
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "dc_snow_flat_night",
+    "result": "victory",
+    "video": "dc_snow_flat_night.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 3243,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 3243,
+    "drawn_frames": 3243,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 54.05,
+    "wall_seconds": 63.37,
+    "realtime_factor": 0.853,
+    "readback_ms_per_frame": 3.43,
+    "unfocused_ticks": 3243,
+    "minimized_ticks": 0,
+    "hidden_ticks": 3243,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "3243",
+    "decoded_frames": 3243
+  },
+  "poster_frame": 1640,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 3243
+  },
+  "sha256": {
+    "dc_snow_flat_night.mp4": "66995caf07169e7097f28332ecd141c5afb7ff6575f680805023e6570c4545f8",
+    "dc_snow_flat_night.png": "66127e7ff85d74222bdca124805241b93ad66d09b6a0ecf2922ab82ef65105bb",
+    "dc_snow_flat_night.jsonl": "882e791cf7eb906ef3c372d8eaf71209ee0e37a2e3a3ddc0ce08fafdd2f5f9d9",
+    "dc_snow_flat_night.js": "7cd95d4d7e1975de73f88fe2204abf8fa02293f473cd21ee1296a4f46cb2f2ec"
+  },
+  "batch": "frameB",
+  "client": "c6",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

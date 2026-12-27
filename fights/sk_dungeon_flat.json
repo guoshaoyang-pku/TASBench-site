@@ -1,0 +1,199 @@
+{
+  "key": "sk_dungeon_flat",
+  "title": "骷髅王",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "dungeon",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "skeletron",
+    "max_duration_seconds": 420,
+    "name": "sk_dungeon_flat",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 120,
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "sk_dungeon_flat",
+      "terrain": "gate",
+      "layout_id": "official-v2-9e6261979267d99e"
+    }
+  },
+  "result": {
+    "scenario": "sk_dungeon_flat",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": "gate",
+      "scene": "sk_dungeon_flat",
+      "layout_id": "official-v2-9e6261979267d99e",
+      "SiteX": 800,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "FossilHelm",
+        "FossilShirt",
+        "FossilPants",
+        "HermesBoots",
+        "CloudinaBalloon",
+        "Aglet",
+        "AnkletoftheWind",
+        "LuckyHorseshoe"
+      ],
+      "Weapons": [
+        "MoltenFury × 1",
+        "HealingPotion × 10",
+        "JestersArrow × 999",
+        "JestersArrow × 999"
+      ],
+      "Buffs": [
+        "Swiftness",
+        "Ironskin",
+        "Regeneration",
+        "Archery",
+        "Calm"
+      ],
+      "BaseHealth": 340,
+      "MaxHealth": 340,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 340,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 2153,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "skeletron",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 35.88,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "Skeletron",
+    "loadout": "stage_default",
+    "speedup": 0.7,
+    "state": "sk_dungeon_flat.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 66.23318099975586,
+    "samples": 1399,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 55435
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "sk_dungeon_flat",
+    "result": "victory",
+    "video": "sk_dungeon_flat.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 2153,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 2153,
+    "drawn_frames": 2153,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 35.88,
+    "wall_seconds": 45.91,
+    "realtime_factor": 0.782,
+    "readback_ms_per_frame": 3.64,
+    "unfocused_ticks": 2153,
+    "minimized_ticks": 0,
+    "hidden_ticks": 2153,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "2153",
+    "decoded_frames": 2153
+  },
+  "poster_frame": 1076,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 2153
+  },
+  "sha256": {
+    "sk_dungeon_flat.mp4": "a9b167e7cca5a882f23b05ddb9dcd461e04fcd6e373ef330a61bd9feaeb3f366",
+    "sk_dungeon_flat.png": "821377d90e769e356aefe993fec87bef8c1da5d33d78547bbaaa983f031c1128",
+    "sk_dungeon_flat.jsonl": "6b57d5f92a66fdeeb9626e2ff4b89514941a0f6ebcb501d90faade1d9ca27192",
+    "sk_dungeon_flat.js": "606357c3045a02f424a7ed67d283f882ddf5a7835c1c7f82d747589cfaad4a92"
+  },
+  "batch": "frameB",
+  "client": "c5",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

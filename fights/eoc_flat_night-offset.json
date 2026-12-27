@@ -1,0 +1,195 @@
+{
+  "key": "eoc_flat_night-offset",
+  "title": "克苏鲁之眼",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "eye_of_cthulhu",
+    "max_duration_seconds": 300,
+    "name": "eoc_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 180,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "eoc_flat_night",
+      "layout_id": "custom-d92e54627eadf26d"
+    }
+  },
+  "result": {
+    "scenario": "eoc_flat_night",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 180,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "eoc_flat_night",
+      "layout_id": "custom-d92e54627eadf26d",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "PlatinumHelmet",
+        "PlatinumChainmail",
+        "PlatinumGreaves",
+        "HermesBoots",
+        "CloudinaBottle",
+        "ShinyRedBalloon",
+        "LuckyHorseshoe",
+        "AnkletoftheWind"
+      ],
+      "Weapons": [
+        "Minishark × 1",
+        "MusketBall × 999",
+        "LesserHealingPotion × 5"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Swiftness",
+        "Regeneration"
+      ],
+      "BaseHealth": 300,
+      "MaxHealth": 300,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 300,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 2839,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "eye_of_cthulhu",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 47.32,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "EyeOfCthulhu",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "eoc_flat_night-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 70.8455001115799,
+    "samples": 1417,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 42182
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "eoc_flat_night",
+    "result": "victory",
+    "video": "eoc_flat_night-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 2839,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 2839,
+    "drawn_frames": 2839,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 47.32,
+    "wall_seconds": 55.4,
+    "realtime_factor": 0.854,
+    "readback_ms_per_frame": 3.83,
+    "unfocused_ticks": 2839,
+    "minimized_ticks": 0,
+    "hidden_ticks": 2839,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "2839",
+    "decoded_frames": 2839
+  },
+  "poster_frame": 1419,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 2839
+  },
+  "sha256": {
+    "eoc_flat_night-offset.mp4": "654c20209cbf00a18f8c54d852c2f9e3e626deb0f02b36698ba6a09174c7630b",
+    "eoc_flat_night-offset.png": "5539bca5fd9bb5b10cdf34c20c1c3b3d1961dee8bb37ac686ca742e0d03b7bf7",
+    "eoc_flat_night-offset.jsonl": "fa522b4775a84b2ea90e8ec3a72c6d1545485ca751dca6f468374aed7cd0e2d2",
+    "eoc_flat_night-offset.js": "9ec2965f3b29bd5583bc430661c3abaca058d67bc5c61befe575ae5a4bfa2d43"
+  },
+  "batch": "frameCustom",
+  "client": "c0",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

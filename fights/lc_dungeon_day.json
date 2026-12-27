@@ -1,0 +1,206 @@
+{
+  "key": "lc_dungeon_day",
+  "title": "拜月教邪教徒",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "dungeon",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "lunatic_cultist",
+    "max_duration_seconds": 420,
+    "name": "lc_dungeon_day",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 230,
+      "rows": [
+        [
+          8,
+          230,
+          0
+        ],
+        [
+          16,
+          230,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "lc_dungeon_day",
+      "layout_id": "official-v2-b3678d6fc7cc1137"
+    }
+  },
+  "result": {
+    "scenario": "lc_dungeon_day",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          8,
+          230,
+          0
+        ],
+        [
+          16,
+          230,
+          0
+        ]
+      ],
+      "width": 230,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "lc_dungeon_day",
+      "layout_id": "official-v2-b3678d6fc7cc1137",
+      "SiteX": 800,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "ShroomiteHelmet",
+        "ShroomiteBreastplate",
+        "ShroomiteLeggings",
+        "AnkhShield",
+        "SniperScope",
+        "DestroyerEmblem",
+        "CelestialStone",
+        "RangerEmblem",
+        "CosmicCarKey"
+      ],
+      "Weapons": [
+        "ChainGun × 1",
+        "GreaterHealingPotion × 30",
+        "IchorBullet × 9999"
+      ],
+      "Buffs": [
+        "UFOMount",
+        "Ironskin",
+        "Regeneration",
+        "Endurance",
+        "Lifeforce",
+        "Wrath",
+        "Rage",
+        "AmmoReservation",
+        "Campfire",
+        "HeartLamp",
+        "Swiftness",
+        "WellFed"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": 7,
+      "StartingHealth": 502,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 3182,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "lunatic_cultist",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 53.03,
+    "hits": 2,
+    "damage_taken": 103,
+    "boss_hp_frac": 0,
+    "plan": "LunaticCultist",
+    "loadout": "stage_default",
+    "speedup": 0.7,
+    "state": "lc_dungeon_day.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 91.17831695079803,
+    "samples": 1926,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 54420
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "lc_dungeon_day",
+    "result": "victory",
+    "video": "lc_dungeon_day.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 3182,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 19.05,
+        "damage": 28,
+        "source": "CultistBossFireBall"
+      },
+      {
+        "t": 38.83,
+        "damage": 75,
+        "source": "Ancient Light"
+      }
+    ],
+    "frames": 3182,
+    "drawn_frames": 3182,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 53.03,
+    "wall_seconds": 68.55,
+    "realtime_factor": 0.774,
+    "readback_ms_per_frame": 3.63,
+    "unfocused_ticks": 3182,
+    "minimized_ticks": 0,
+    "hidden_ticks": 3182,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "3182",
+    "decoded_frames": 3182
+  },
+  "poster_frame": 1949,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 3182
+  },
+  "sha256": {
+    "lc_dungeon_day.mp4": "a80648f1cddb840302e3c234422c1c8f167186e8865c63184faec1b3fe16584f",
+    "lc_dungeon_day.png": "9129e9b87c75a61238246e0c7f848284921efb36dd652302e943eaaf9ab77f52",
+    "lc_dungeon_day.jsonl": "c69f3487363b8b3772c03522333da0a3204d5477c472a5dad89a7610dc3e76ba",
+    "lc_dungeon_day.js": "6726e346fbd567e1470fc779b0b7a33894f9b7383aec30aafca6b2d99177baa8"
+  },
+  "batch": "frameA",
+  "client": "c4",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

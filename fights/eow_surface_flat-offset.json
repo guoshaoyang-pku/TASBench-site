@@ -1,0 +1,201 @@
+{
+  "key": "eow_surface_flat-offset",
+  "title": "世界吞噬怪",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "corruption",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "eater_of_worlds",
+    "max_duration_seconds": 360,
+    "name": "eow_surface_flat",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 120,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "eow_surface_flat",
+      "terrain": "substrate",
+      "layout_id": "custom-21e47b0fd9a0e42a"
+    }
+  },
+  "result": {
+    "scenario": "eow_surface_flat",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": "substrate",
+      "scene": "eow_surface_flat",
+      "layout_id": "custom-21e47b0fd9a0e42a",
+      "SiteX": 1600,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "PlatinumHelmet",
+        "PlatinumChainmail",
+        "PlatinumGreaves",
+        "HermesBoots",
+        "CloudinaBottle",
+        "ShinyRedBalloon",
+        "LuckyHorseshoe",
+        "Aglet"
+      ],
+      "Weapons": [
+        "Grenade × 999",
+        "Minishark × 1",
+        "MusketBall × 999"
+      ],
+      "Buffs": [
+        "Swiftness",
+        "Ironskin",
+        "Archery"
+      ],
+      "BaseHealth": 300,
+      "MaxHealth": 300,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 300,
+      "SetupSpawns": 0,
+      "MaxWormParts": 67,
+      "FightTicks": 8109,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "eater_of_worlds",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 135.15,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "EaterOfWorlds",
+    "loadout": "stage_default",
+    "speedup": 0.9,
+    "state": "eow_surface_flat-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 171.210480093956,
+    "samples": 3619,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 76640
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "eow_surface_flat",
+    "result": "victory",
+    "video": "eow_surface_flat-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 8109,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 8109,
+    "drawn_frames": 8109,
+    "camera_pixels": [
+      0,
+      352
+    ],
+    "framed_draws": 8109,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 135.15,
+    "wall_seconds": 154.67,
+    "realtime_factor": 0.874,
+    "readback_ms_per_frame": 3.36,
+    "unfocused_ticks": 8109,
+    "minimized_ticks": 0,
+    "hidden_ticks": 8109,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "8109",
+    "decoded_frames": 8109
+  },
+  "poster_frame": 1350,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 8109
+  },
+  "sha256": {
+    "eow_surface_flat-offset.mp4": "827ef5f98b25d9b290b733e792015b3f624a94bfc96a183c67ec95a7488cf5e9",
+    "eow_surface_flat-offset.png": "d2bd7c53cf1e464ea502d3f3ee01ae1a85b6ad6e912d52fa9389b1b30f96a2b5",
+    "eow_surface_flat-offset.jsonl": "311c3886c2efc2639532c279dc5d0ebac1a90114df52f60da629a8ece61f8cc3",
+    "eow_surface_flat-offset.js": "19c566871f898a9f8c489d9d8fda6f83f61c0a0c790cf9556252d1ee45f0fafd"
+  },
+  "batch": "frameBridge",
+  "client": "c0",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

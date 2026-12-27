@@ -1,0 +1,204 @@
+{
+  "key": "qs_hallow_day",
+  "title": "史莱姆皇后",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "hallow",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "queen_slime",
+    "max_duration_seconds": 420,
+    "name": "qs_hallow_day",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 180,
+      "rows": [
+        [
+          12,
+          180,
+          0
+        ],
+        [
+          24,
+          180,
+          0
+        ],
+        [
+          36,
+          180,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "qs_hallow_day",
+      "terrain": "hallow-vault",
+      "layout_id": "official-v2-e34c006ba4aa47d7"
+    }
+  },
+  "result": {
+    "scenario": "qs_hallow_day",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          12,
+          180,
+          0
+        ],
+        [
+          24,
+          180,
+          0
+        ],
+        [
+          36,
+          180,
+          0
+        ]
+      ],
+      "width": 180,
+      "world": "air-v2",
+      "terrain": "hallow-vault",
+      "scene": "qs_hallow_day",
+      "layout_id": "official-v2-e34c006ba4aa47d7",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "TitaniumHelmet",
+        "TitaniumBreastplate",
+        "TitaniumLeggings",
+        "AngelWings",
+        "LightningBoots",
+        "RangerEmblem",
+        "CloudinaBalloon",
+        "MagicQuiver"
+      ],
+      "Weapons": [
+        "TitaniumRepeater × 1",
+        "JestersArrow × 999",
+        "HealingPotion × 10"
+      ],
+      "Buffs": [
+        "Archery",
+        "Wrath",
+        "Rage",
+        "Ironskin",
+        "Swiftness",
+        "Regeneration",
+        "Endurance",
+        "Campfire",
+        "HeartLamp",
+        "WellFed",
+        "Lifeforce"
+      ],
+      "BaseHealth": 400,
+      "MaxHealth": 480,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 401,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 5195,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "queen_slime",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 86.58,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "QueenSlime",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "qs_hallow_day.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 127.54654097557068,
+    "samples": 2620,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 59423
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "qs_hallow_day",
+    "result": "victory",
+    "video": "qs_hallow_day.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 5195,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 5195,
+    "drawn_frames": 5195,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 86.58,
+    "wall_seconds": 102.06,
+    "realtime_factor": 0.848,
+    "readback_ms_per_frame": 3.04,
+    "unfocused_ticks": 5195,
+    "minimized_ticks": 0,
+    "hidden_ticks": 5195,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "5195",
+    "decoded_frames": 5195
+  },
+  "poster_frame": 3258,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 5195
+  },
+  "sha256": {
+    "qs_hallow_day.mp4": "f3ef9fade5c84006fc327c01abbf6284b11c5964f34798f0bd4d5003ccdab72c",
+    "qs_hallow_day.png": "dab16a332270cc195fa11dbb60a29408f8a3a3fc0854b3ea62027e49a2c00dcf",
+    "qs_hallow_day.jsonl": "daa4c96286528e135cfc9ae4b6c0bee77cad3069ad3a5ef958d3156e4f35a023",
+    "qs_hallow_day.js": "e2d954115e2b1bef15bda867c4c393ff3a272c0bc3533ffa9f920b5f8afe65d2"
+  },
+  "batch": "frameB",
+  "client": "c8",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

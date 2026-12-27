@@ -1,0 +1,196 @@
+{
+  "key": "eol_hallow_night",
+  "title": "光之女皇 · 夜",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "hallow",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "empress_of_light",
+    "max_duration_seconds": 420,
+    "name": "eol_hallow_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 260,
+      "rows": [
+        [
+          9,
+          260,
+          0
+        ],
+        [
+          18,
+          260,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "eol_hallow_night",
+      "terrain": "hallow-canopy",
+      "layout_id": "official-v2-4f8c30287c93631a"
+    }
+  },
+  "result": {
+    "scenario": "eol_hallow_night",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          9,
+          260,
+          0
+        ],
+        [
+          18,
+          260,
+          0
+        ]
+      ],
+      "width": 260,
+      "world": "air-v2",
+      "terrain": "hallow-canopy",
+      "scene": "eol_hallow_night",
+      "layout_id": "official-v2-4f8c30287c93631a",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "ShroomiteHelmet",
+        "ShroomiteBreastplate",
+        "ShroomiteLeggings",
+        "AnkhShield",
+        "SniperScope",
+        "DestroyerEmblem",
+        "CelestialStone",
+        "RangerEmblem",
+        "CosmicCarKey"
+      ],
+      "Weapons": [
+        "ChainGun × 1",
+        "GreaterHealingPotion × 30",
+        "IchorBullet × 9999"
+      ],
+      "Buffs": [
+        "UFOMount",
+        "Ironskin",
+        "Regeneration",
+        "Endurance",
+        "Lifeforce",
+        "Wrath",
+        "Rage",
+        "AmmoReservation",
+        "Campfire",
+        "HeartLamp",
+        "Swiftness",
+        "WellFed"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": 7,
+      "StartingHealth": 502,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 4434,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "empress_of_light",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 73.9,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "EmpressOfLight",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "eol_hallow_night.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 110.8606059551239,
+    "samples": 2268,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 58634
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "eol_hallow_night",
+    "result": "victory",
+    "video": "eol_hallow_night.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 4434,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 4434,
+    "drawn_frames": 4434,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 73.9,
+    "wall_seconds": 92.07,
+    "realtime_factor": 0.803,
+    "readback_ms_per_frame": 3.09,
+    "unfocused_ticks": 4434,
+    "minimized_ticks": 0,
+    "hidden_ticks": 4434,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "4434",
+    "decoded_frames": 4434
+  },
+  "poster_frame": 3059,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 4434
+  },
+  "sha256": {
+    "eol_hallow_night.mp4": "14129231ab6a4b8fcec066121ae944ae105a27da6ecd70d032885970f9d31df7",
+    "eol_hallow_night.png": "1eda406c57416a47a05cb49071a8d827c327c8b9c1939c5dd11927aef22d15b9",
+    "eol_hallow_night.jsonl": "eb6689e2ef9e5b0c8698e33026382dfce464d170d7d50fbc45ff9d9925a3c62c",
+    "eol_hallow_night.js": "1590432c285d74aa5ff604714487ab3038a7e9a361d857c633fd2ca87018e997"
+  },
+  "batch": "frameLight",
+  "client": "c0",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

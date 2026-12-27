@@ -1,0 +1,256 @@
+{
+  "key": "ml_flat_night-offset",
+  "title": "月亮领主",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "min_preboss",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "moon_lord",
+    "max_duration_seconds": 600,
+    "name": "ml_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 280,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "ml_flat_night",
+      "layout_id": "custom-32d25a9a7663dd78"
+    }
+  },
+  "result": {
+    "scenario": "ml_flat_night",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 280,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "ml_flat_night",
+      "layout_id": "custom-32d25a9a7663dd78",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "ShroomiteHelmet",
+        "ShroomiteBreastplate",
+        "ShroomiteLeggings",
+        "AnkhShield",
+        "SniperScope",
+        "DestroyerEmblem",
+        "CelestialStone",
+        "RangerEmblem",
+        "CosmicCarKey"
+      ],
+      "Weapons": [
+        "ChainGun × 1",
+        "GreaterHealingPotion × 30",
+        "ChlorophyteBullet × 9999"
+      ],
+      "Buffs": [
+        "UFOMount",
+        "Ironskin",
+        "Regeneration",
+        "Endurance",
+        "Lifeforce",
+        "Wrath",
+        "Rage",
+        "AmmoReservation",
+        "Campfire",
+        "HeartLamp",
+        "Swiftness",
+        "WellFed"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": 7,
+      "StartingHealth": 502,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 10547,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "moon_lord",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 175.78,
+    "hits": 9,
+    "damage_taken": 390,
+    "boss_hp_frac": 0,
+    "plan": "MoonLord",
+    "loadout": "min_preboss",
+    "speedup": 0.5,
+    "state": "ml_flat_night-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 402.3507570028305,
+    "samples": 8389,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 709
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "ml_flat_night",
+    "result": "victory",
+    "video": "ml_flat_night-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 10547,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 15.85,
+        "damage": 15,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 109.85,
+        "damage": 51,
+        "source": "PhantasmalDeathray"
+      },
+      {
+        "t": 114.8,
+        "damage": 48,
+        "source": "PhantasmalDeathray"
+      },
+      {
+        "t": 129.87,
+        "damage": 39,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 138.28,
+        "damage": 48,
+        "source": "PhantasmalSphere"
+      },
+      {
+        "t": 138.95,
+        "damage": 57,
+        "source": "PhantasmalDeathray"
+      },
+      {
+        "t": 149.78,
+        "damage": 40,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 153.58,
+        "damage": 55,
+        "source": "PhantasmalDeathray"
+      },
+      {
+        "t": 156.6,
+        "damage": 37,
+        "source": "PhantasmalEye"
+      }
+    ],
+    "frames": 10547,
+    "drawn_frames": 10547,
+    "camera_pixels": [
+      0,
+      0
+    ],
+    "framed_draws": 0,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 175.78,
+    "wall_seconds": 363.02,
+    "realtime_factor": 0.484,
+    "readback_ms_per_frame": 2.77,
+    "unfocused_ticks": 10547,
+    "minimized_ticks": 0,
+    "hidden_ticks": 10547,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "10547",
+    "decoded_frames": 10547
+  },
+  "poster_frame": 6174,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 10547
+  },
+  "sha256": {
+    "ml_flat_night-offset.mp4": "4c9965769a496e322486a975b006bf3b5d62b197f428a8bfb52ac729d3231d77",
+    "ml_flat_night-offset.png": "54820be2ef0696dbd39344e8e19d0900632264665d9591c7a80cbbccaca58fb5",
+    "ml_flat_night-offset.jsonl": "58e812ddb068ece5ece7dc9522376e1c747b8da05e755fc3f03e22411ab3f590",
+    "ml_flat_night-offset.js": "e69f097f99e33221cfa2ae5db283c6dea2945f5642214571e814cd50538cd041"
+  },
+  "batch": "framePairs",
+  "client": "c12",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

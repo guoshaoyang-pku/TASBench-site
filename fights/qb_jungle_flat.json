@@ -1,0 +1,209 @@
+{
+  "key": "qb_jungle_flat",
+  "title": "蜂王",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "jungle",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "queen_bee",
+    "max_duration_seconds": 360,
+    "name": "qb_jungle_flat",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 120,
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "qb_jungle_flat",
+      "layout_id": "official-v2-d3bd9b220a593ae0"
+    }
+  },
+  "result": {
+    "scenario": "qb_jungle_flat",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "qb_jungle_flat",
+      "layout_id": "official-v2-d3bd9b220a593ae0",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "FossilHelm",
+        "FossilShirt",
+        "FossilPants",
+        "HermesBoots",
+        "CloudinaBalloon",
+        "Aglet",
+        "AnkletoftheWind",
+        "LuckyHorseshoe"
+      ],
+      "Weapons": [
+        "MoltenFury × 1",
+        "HealingPotion × 10",
+        "JestersArrow × 999",
+        "JestersArrow × 999"
+      ],
+      "Buffs": [
+        "Swiftness",
+        "Ironskin",
+        "Regeneration",
+        "Archery",
+        "Calm"
+      ],
+      "BaseHealth": 300,
+      "MaxHealth": 300,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 300,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 2753,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "queen_bee",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 45.88,
+    "hits": 2,
+    "damage_taken": 38,
+    "boss_hp_frac": 0,
+    "plan": "QueenBee",
+    "loadout": "stage_default",
+    "speedup": 0.8,
+    "state": "qb_jungle_flat.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 91.19957995414734,
+    "samples": 1909,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 52760
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "qb_jungle_flat",
+    "result": "victory",
+    "video": "qb_jungle_flat.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 2753,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 21.03,
+        "damage": 21,
+        "source": "Queen Bee"
+      },
+      {
+        "t": 37.2,
+        "damage": 17,
+        "source": "Queen Bee"
+      }
+    ],
+    "frames": 2753,
+    "drawn_frames": 2753,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 45.88,
+    "wall_seconds": 56.82,
+    "realtime_factor": 0.807,
+    "readback_ms_per_frame": 3.51,
+    "unfocused_ticks": 2753,
+    "minimized_ticks": 0,
+    "hidden_ticks": 2753,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "2753",
+    "decoded_frames": 2753
+  },
+  "poster_frame": 703,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 2753
+  },
+  "sha256": {
+    "qb_jungle_flat.mp4": "a1d6b6cd8b8ebd4d440b38b3334f96f2cec993fc7436ac06304673b9e049f6ff",
+    "qb_jungle_flat.png": "cd6fdc948d0b0dc8b78d2d3214d8a7f8e2b352420ff1dc928664f10d9fa8c67b",
+    "qb_jungle_flat.jsonl": "4b67c862dfb5eca531efc525f36dbc321b40e507b91e3129aa18e0d372484792",
+    "qb_jungle_flat.js": "b2efe7ae38835143f4ab04dc00c1e600a8775d9144dbf14e5d45ceb821c04521"
+  },
+  "batch": "frameB",
+  "client": "c4",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

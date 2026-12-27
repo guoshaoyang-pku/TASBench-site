@@ -1,0 +1,217 @@
+{
+  "key": "df_ocean_night",
+  "title": "猪龙鱼公爵",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "ocean",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "min_preboss",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "duke_fishron",
+    "max_duration_seconds": 420,
+    "name": "df_ocean_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 338,
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "df_ocean_night",
+      "terrain": "ocean-pier",
+      "layout_id": "official-v2-e3e5a9230c27e5a2"
+    }
+  },
+  "result": {
+    "scenario": "df_ocean_night",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "width": 338,
+      "world": "air-v2",
+      "terrain": "ocean-pier",
+      "scene": "df_ocean_night",
+      "layout_id": "official-v2-e3e5a9230c27e5a2",
+      "SiteX": 219,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "HallowedHelmet",
+        "HallowedPlateMail",
+        "HallowedGreaves",
+        "FrostsparkBoots",
+        "LeafWings",
+        "RangerEmblem",
+        "AvengerEmblem"
+      ],
+      "Weapons": [
+        "Megashark × 1",
+        "GreaterHealingPotion × 10",
+        "IchorBullet × 9999",
+        "IchorBullet × 9999"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Swiftness",
+        "Regeneration",
+        "Campfire",
+        "HeartLamp",
+        "Endurance",
+        "WellFed",
+        "Lifeforce"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 501,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 11596,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "duke_fishron",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 193.27,
+    "hits": 3,
+    "damage_taken": 249,
+    "boss_hp_frac": 0,
+    "plan": "DukeFishron",
+    "loadout": "min_preboss",
+    "speedup": 0.7,
+    "state": "df_ocean_night.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 285.5698449611664,
+    "samples": 5866,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 43191
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "df_ocean_night",
+    "result": "victory",
+    "video": "df_ocean_night.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 11596,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 158.05,
+        "damage": 97,
+        "source": "Duke Fishron"
+      },
+      {
+        "t": 181.2,
+        "damage": 71,
+        "source": "Duke Fishron"
+      },
+      {
+        "t": 182.22,
+        "damage": 81,
+        "source": "Sharkron"
+      }
+    ],
+    "frames": 11596,
+    "drawn_frames": 11596,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 193.27,
+    "wall_seconds": 268.45,
+    "realtime_factor": 0.72,
+    "readback_ms_per_frame": 3.77,
+    "unfocused_ticks": 11596,
+    "minimized_ticks": 0,
+    "hidden_ticks": 11596,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "11596",
+    "decoded_frames": 11596
+  },
+  "poster_frame": 8625,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 11596
+  },
+  "sha256": {
+    "df_ocean_night.mp4": "05208c99da3fe45b41f9494ebbad6e2960552f746558f9ff7f6b5244ac0a642e",
+    "df_ocean_night.png": "4a75bf2c2eeb209449ce26216c53d2eaaf865bbc0f9c033395d08244a79e6ac3",
+    "df_ocean_night.jsonl": "39cbd5e59b5aea98013e7bf90cd8805dea4394266d281b897a009cf5125b6f62",
+    "df_ocean_night.js": "63775a8b5682d25205bea61a24a094253cc2ac9a67dd426cefee387a9361121a"
+  },
+  "batch": "frameA",
+  "client": "c1",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

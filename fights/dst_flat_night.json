@@ -1,0 +1,217 @@
+{
+  "key": "dst_flat_night",
+  "title": "毁灭者",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "destroyer",
+    "max_duration_seconds": 480,
+    "name": "dst_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 150,
+      "rows": [
+        [
+          80,
+          150,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "dst_flat_night",
+      "terrain": "substrate",
+      "layout_id": "official-v2-e30a6d497c76a640"
+    }
+  },
+  "result": {
+    "scenario": "dst_flat_night",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          80,
+          150,
+          0
+        ]
+      ],
+      "width": 150,
+      "world": "air-v2",
+      "terrain": "substrate",
+      "scene": "dst_flat_night",
+      "layout_id": "official-v2-e30a6d497c76a640",
+      "SiteX": 1600,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "AdamantiteMask",
+        "AdamantiteBreastplate",
+        "AdamantiteLeggings",
+        "FairyWings",
+        "FrostsparkBoots",
+        "LuckyHorseshoe",
+        "MagicQuiver",
+        "RangerEmblem"
+      ],
+      "Weapons": [
+        "DaedalusStormbow × 1",
+        "AdamantiteRepeater × 1",
+        "GreaterHealingPotion × 15",
+        "JestersArrow × 999",
+        "HolyArrow × 999"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Regeneration",
+        "Swiftness",
+        "Archery",
+        "Wrath",
+        "Endurance",
+        "Calm",
+        "Campfire",
+        "HeartLamp",
+        "WellFed",
+        "Lifeforce"
+      ],
+      "BaseHealth": 400,
+      "MaxHealth": 480,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 401,
+      "SetupSpawns": 0,
+      "MaxWormParts": 82,
+      "FightTicks": 7195,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "destroyer",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 119.92,
+    "hits": 5,
+    "damage_taken": 112,
+    "boss_hp_frac": 0,
+    "plan": "Destroyer",
+    "loadout": "stage_default",
+    "speedup": 0.9,
+    "state": "dst_flat_night.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 139.2438269853592,
+    "samples": 2941,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 68749
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "dst_flat_night",
+    "result": "victory",
+    "video": "dst_flat_night.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 7195,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 28.7,
+        "damage": 9,
+        "source": "HarpyFeather"
+      },
+      {
+        "t": 42.43,
+        "damage": 42,
+        "source": "Wyvern"
+      },
+      {
+        "t": 92.25,
+        "damage": 24,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 93.43,
+        "damage": 15,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 107.12,
+        "damage": 22,
+        "source": "DeathLaser"
+      }
+    ],
+    "frames": 7195,
+    "drawn_frames": 7195,
+    "camera_pixels": [
+      0,
+      352
+    ],
+    "framed_draws": 7195,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 119.92,
+    "wall_seconds": 124.33,
+    "realtime_factor": 0.964,
+    "readback_ms_per_frame": 3.16,
+    "unfocused_ticks": 7195,
+    "minimized_ticks": 0,
+    "hidden_ticks": 7195,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "7195",
+    "decoded_frames": 7195
+  },
+  "poster_frame": 1260,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 7195
+  },
+  "sha256": {
+    "dst_flat_night.mp4": "85dbb6b235bdec34c37815dc0cdf16d2eb181d3335c6b1a2e8afd9c879bcdb58",
+    "dst_flat_night.png": "0fe00a07e1838b117a601d71fd67b4dae07b60596948057fa42dd0d8457edbf7",
+    "dst_flat_night.jsonl": "b194bc48f8cacca0b3e2282fa863a0a7a8ebfe09199fca5a8d50d2480875f646",
+    "dst_flat_night.js": "ef7d00fc5287d476112f9d90111582734bb416d85476734b0390a47be13561c4"
+  },
+  "batch": "camera2",
+  "client": "c1",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

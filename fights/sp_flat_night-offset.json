@@ -1,0 +1,220 @@
+{
+  "key": "sp_flat_night-offset",
+  "title": "机械骷髅王",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "skeletron_prime",
+    "max_duration_seconds": 480,
+    "name": "sp_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 120,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "sp_flat_night",
+      "layout_id": "custom-a47c5d66cee098b7"
+    }
+  },
+  "result": {
+    "scenario": "sp_flat_night",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "sp_flat_night",
+      "layout_id": "custom-a47c5d66cee098b7",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "AdamantiteMask",
+        "AdamantiteBreastplate",
+        "AdamantiteLeggings",
+        "FairyWings",
+        "FrostsparkBoots",
+        "LuckyHorseshoe",
+        "MagicQuiver",
+        "RangerEmblem"
+      ],
+      "Weapons": [
+        "DaedalusStormbow × 1",
+        "GreaterHealingPotion × 15",
+        "CursedArrow × 999",
+        "HolyArrow × 999"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Regeneration",
+        "Swiftness",
+        "Archery",
+        "Wrath",
+        "Endurance",
+        "Calm",
+        "Campfire",
+        "HeartLamp",
+        "WellFed",
+        "Lifeforce"
+      ],
+      "BaseHealth": 400,
+      "MaxHealth": 480,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 401,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 2587,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "skeletron_prime",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 43.12,
+    "hits": 3,
+    "damage_taken": 87,
+    "boss_hp_frac": 0,
+    "plan": "SkeletronPrime",
+    "loadout": "stage_default",
+    "speedup": 0.6,
+    "state": "sp_flat_night-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 91.23365795612335,
+    "samples": 1872,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 44218
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "sp_flat_night",
+    "result": "victory",
+    "video": "sp_flat_night-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 2587,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 3.48,
+        "damage": 29,
+        "source": "DeathLaser"
+      },
+      {
+        "t": 10.15,
+        "damage": 27,
+        "source": "Prime Vice"
+      },
+      {
+        "t": 15.08,
+        "damage": 31,
+        "source": "Prime Vice"
+      }
+    ],
+    "frames": 2587,
+    "drawn_frames": 2587,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 43.12,
+    "wall_seconds": 65.07,
+    "realtime_factor": 0.663,
+    "readback_ms_per_frame": 3.7,
+    "unfocused_ticks": 2587,
+    "minimized_ticks": 0,
+    "hidden_ticks": 2587,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "2587",
+    "decoded_frames": 2587
+  },
+  "poster_frame": 826,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 2587
+  },
+  "sha256": {
+    "sp_flat_night-offset.mp4": "3cf6b2b0353ddddfc7d37949a92cf6e7f81e8c38dd346137061c9a88595305ff",
+    "sp_flat_night-offset.png": "2fa1d15734d205826dce1a36c45254193b492f94098c6783e0b5011cd6d51162",
+    "sp_flat_night-offset.jsonl": "e6a09687b97cc734c5e82b7cd7478bbb7b5d32405eb3fa8e9b679690daeaace1",
+    "sp_flat_night-offset.js": "d466ef306e3bc02663c0d293870654309120c5a73242e12c67ba4ec2921f74b8"
+  },
+  "batch": "frameCustom",
+  "client": "c1",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

@@ -1,0 +1,225 @@
+{
+  "key": "gl_temple_enclosed-offset",
+  "title": "石巨人",
+  "job": {
+    "arena": "enclosed",
+    "biome": "jungle",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "min_preboss",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "golem",
+    "max_duration_seconds": 420,
+    "name": "gl_temple_enclosed",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "custom",
+      "width": 190,
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "gl_temple_enclosed",
+      "layout_id": "custom-2278af1d10708f13"
+    }
+  },
+  "result": {
+    "scenario": "gl_temple_enclosed",
+    "arena": {
+      "group": "custom",
+      "rows": [
+        [
+          9,
+          84,
+          -12
+        ],
+        [
+          21,
+          84,
+          12
+        ],
+        [
+          34,
+          64,
+          0
+        ]
+      ],
+      "width": 190,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "gl_temple_enclosed",
+      "layout_id": "custom-2278af1d10708f13",
+      "SiteX": 2100,
+      "SiteY": 700,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "HallowedHelmet",
+        "HallowedPlateMail",
+        "HallowedGreaves",
+        "FrostsparkBoots",
+        "FlameWings",
+        "RangerEmblem"
+      ],
+      "Weapons": [
+        "Megashark × 1",
+        "GreaterHealingPotion × 10",
+        "ChlorophyteBullet × 9999",
+        "ChlorophyteBullet × 9999"
+      ],
+      "Buffs": [
+        "Ironskin",
+        "Swiftness",
+        "Regeneration",
+        "Campfire",
+        "HeartLamp",
+        "Endurance",
+        "WellFed",
+        "Lifeforce"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 501,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 15544,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "golem",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 259.07,
+    "hits": 4,
+    "damage_taken": 74,
+    "boss_hp_frac": 0,
+    "plan": "Golem",
+    "loadout": "min_preboss",
+    "speedup": 0.3,
+    "state": "gl_temple_enclosed-offset.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 980.0522000789642,
+    "samples": 18927,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 24471
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "gl_temple_enclosed",
+    "result": "victory",
+    "video": "gl_temple_enclosed-offset.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 15544,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 40.37,
+        "damage": 12,
+        "source": "Fireball"
+      },
+      {
+        "t": 44.83,
+        "damage": 10,
+        "source": "Fireball"
+      },
+      {
+        "t": 174.9,
+        "damage": 28,
+        "source": "Fireball"
+      },
+      {
+        "t": 182.23,
+        "damage": 24,
+        "source": "Fireball"
+      }
+    ],
+    "frames": 15544,
+    "drawn_frames": 15544,
+    "camera_pixels": [
+      0,
+      0
+    ],
+    "framed_draws": 0,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 259.07,
+    "wall_seconds": 961.51,
+    "realtime_factor": 0.269,
+    "readback_ms_per_frame": 3.67,
+    "unfocused_ticks": 15544,
+    "minimized_ticks": 0,
+    "hidden_ticks": 15544,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "15544",
+    "decoded_frames": 15544
+  },
+  "poster_frame": 15508,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 15544
+  },
+  "sha256": {
+    "gl_temple_enclosed-offset.mp4": "2573d097b8c5b2ac58be1c25f579ebc0a9d23f59b2af358ab539302493d980f2",
+    "gl_temple_enclosed-offset.png": "f885c9ba2a5b46cccead822bde61fcf6353caba9c18c6cb4015a514c0d3c0d12",
+    "gl_temple_enclosed-offset.jsonl": "4403b646d7893494588a8932b2927224bcf5c2bec3be5a49950769a459fb4a72",
+    "gl_temple_enclosed-offset.js": "82df305e18e6ba979f7fdf91fe3c4c3ce17c1f55ef3c5ba0127e8c39bf929d9b"
+  },
+  "batch": "framePairs",
+  "client": "c8",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

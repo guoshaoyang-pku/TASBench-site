@@ -1,0 +1,194 @@
+{
+  "key": "boc_surface_flat",
+  "title": "克苏鲁之脑",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "crimson",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "brain_of_cthulhu",
+    "max_duration_seconds": 360,
+    "name": "boc_surface_flat",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 120,
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "boc_surface_flat",
+      "layout_id": "official-v2-b59b77d04f02c762"
+    }
+  },
+  "result": {
+    "scenario": "boc_surface_flat",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          12,
+          120,
+          0
+        ],
+        [
+          24,
+          120,
+          0
+        ],
+        [
+          36,
+          120,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "boc_surface_flat",
+      "layout_id": "official-v2-b59b77d04f02c762",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "PlatinumHelmet",
+        "PlatinumChainmail",
+        "PlatinumGreaves",
+        "HermesBoots",
+        "CloudinaBottle",
+        "ShinyRedBalloon",
+        "LuckyHorseshoe",
+        "Aglet"
+      ],
+      "Weapons": [
+        "PlatinumBow × 1",
+        "JestersArrow × 999"
+      ],
+      "Buffs": [
+        "Swiftness",
+        "Ironskin",
+        "Archery"
+      ],
+      "BaseHealth": 300,
+      "MaxHealth": 300,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 300,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 3219,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "brain_of_cthulhu",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 53.65,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "BrainOfCthulhu",
+    "loadout": "stage_default",
+    "speedup": 0.7,
+    "state": "boc_surface_flat.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 93.19282698631287,
+    "samples": 1924,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 49923
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "boc_surface_flat",
+    "result": "victory",
+    "video": "boc_surface_flat.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 3219,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 3219,
+    "drawn_frames": 3219,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 53.65,
+    "wall_seconds": 71.46,
+    "realtime_factor": 0.751,
+    "readback_ms_per_frame": 3.94,
+    "unfocused_ticks": 3219,
+    "minimized_ticks": 0,
+    "hidden_ticks": 3219,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "3219",
+    "decoded_frames": 3219
+  },
+  "poster_frame": 1609,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 3219
+  },
+  "sha256": {
+    "boc_surface_flat.mp4": "56953b0f9014b5c60a2a80208844b73a10e7d1203d6f09f91a638fafc5aa5962",
+    "boc_surface_flat.png": "18141a3ba19d0ba65c7ccdc286e41083ad8e6370957bc475c2dc6358f37791b5",
+    "boc_surface_flat.jsonl": "248985538b4cd3696bf53bdc451e0238e6d4c74283189889adda002878afa723",
+    "boc_surface_flat.js": "adf0e775096355241a1c3de895848540033ed2648584f3ed7e699aba7e240a7f"
+  },
+  "batch": "frameB",
+  "client": "c3",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

@@ -1,0 +1,181 @@
+{
+  "key": "eow_surface_flat",
+  "title": "世界吞噬怪",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "corruption",
+    "time": "day",
+    "weather": "clear",
+    "loadout": "stage_default",
+    "buffs": "none",
+    "rescue_budget_ms": 16,
+    "boss": "eater_of_worlds",
+    "max_duration_seconds": 360,
+    "name": "eow_surface_flat",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 120,
+      "rows": [
+        [
+          40,
+          96,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "eow_surface_flat",
+      "terrain": "substrate",
+      "layout_id": "official-v2-a3e99d71fe1b6cb4"
+    }
+  },
+  "result": {
+    "scenario": "eow_surface_flat",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          40,
+          96,
+          0
+        ]
+      ],
+      "width": 120,
+      "world": "air-v2",
+      "terrain": "substrate",
+      "scene": "eow_surface_flat",
+      "layout_id": "official-v2-a3e99d71fe1b6cb4",
+      "SiteX": 1600,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "PlatinumHelmet",
+        "PlatinumChainmail",
+        "PlatinumGreaves",
+        "HermesBoots",
+        "CloudinaBottle",
+        "ShinyRedBalloon",
+        "LuckyHorseshoe",
+        "Aglet"
+      ],
+      "Weapons": [
+        "Grenade × 999",
+        "Minishark × 1",
+        "MusketBall × 999"
+      ],
+      "Buffs": [
+        "Swiftness",
+        "Ironskin",
+        "Archery"
+      ],
+      "BaseHealth": 300,
+      "MaxHealth": 300,
+      "GameMode": 0,
+      "Mount": -1,
+      "StartingHealth": 300,
+      "SetupSpawns": 0,
+      "MaxWormParts": 67,
+      "FightTicks": 11490,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "eater_of_worlds",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 191.5,
+    "hits": 0,
+    "damage_taken": 0,
+    "boss_hp_frac": 0,
+    "plan": "EaterOfWorlds",
+    "loadout": "stage_default",
+    "speedup": 1,
+    "state": "eow_surface_flat.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 210.12361896038055,
+    "samples": 4465,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 68643
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "eow_surface_flat",
+    "result": "victory",
+    "video": "eow_surface_flat.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 11490,
+    "result_row": 0,
+    "hurts": [],
+    "frames": 11490,
+    "drawn_frames": 11490,
+    "camera_pixels": [
+      0,
+      352
+    ],
+    "framed_draws": 11490,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 191.5,
+    "wall_seconds": 195.99,
+    "realtime_factor": 0.977,
+    "readback_ms_per_frame": 3.21,
+    "unfocused_ticks": 11490,
+    "minimized_ticks": 0,
+    "hidden_ticks": 11490,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "11490",
+    "decoded_frames": 11490
+  },
+  "poster_frame": 660,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 11490
+  },
+  "sha256": {
+    "eow_surface_flat.mp4": "f46a7a290057c40a51f3458440bd2134d421b91ba1c997b9cb1dc7382c11cedd",
+    "eow_surface_flat.png": "519d9b4b5f6d93b3b6d78069ff365c5b04a60ddc42d5a4f65f8042b69af5ca89",
+    "eow_surface_flat.jsonl": "1bbe8cf0035b178e942ab1106fefc244551647ccac658ca6fa9e7fc3e3e650cf",
+    "eow_surface_flat.js": "d62e532744fb00f86ff1dca464fc9ea4c7e1e4966be8d9664c28e93ae9e1138e"
+  },
+  "batch": "camera2",
+  "client": "c0",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}

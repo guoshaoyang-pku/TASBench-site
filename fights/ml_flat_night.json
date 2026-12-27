@@ -1,0 +1,271 @@
+{
+  "key": "ml_flat_night",
+  "title": "月亮领主",
+  "job": {
+    "arena": "flat_platforms",
+    "biome": "forest",
+    "time": "night",
+    "weather": "clear",
+    "loadout": "min_preboss",
+    "buffs": "standard",
+    "rescue_budget_ms": 16,
+    "boss": "moon_lord",
+    "max_duration_seconds": 600,
+    "name": "ml_flat_night",
+    "profile": "classic_candidate",
+    "trial_arena": {
+      "group": "official-v2",
+      "width": 280,
+      "rows": [
+        [
+          9,
+          280,
+          0
+        ],
+        [
+          18,
+          280,
+          0
+        ]
+      ],
+      "world": "air-v2",
+      "scene": "ml_flat_night",
+      "layout_id": "official-v2-b6f3d8938467c407"
+    }
+  },
+  "result": {
+    "scenario": "ml_flat_night",
+    "arena": {
+      "group": "official-v2",
+      "rows": [
+        [
+          9,
+          280,
+          0
+        ],
+        [
+          18,
+          280,
+          0
+        ]
+      ],
+      "width": 280,
+      "world": "air-v2",
+      "terrain": null,
+      "scene": "ml_flat_night",
+      "layout_id": "official-v2-b6f3d8938467c407",
+      "SiteX": 2100,
+      "SiteY": 232,
+      "Checks": 2,
+      "MaxItems": 0,
+      "MaxWood": 0,
+      "MaxAcorns": 0,
+      "Gear": [
+        "ShroomiteHelmet",
+        "ShroomiteBreastplate",
+        "ShroomiteLeggings",
+        "AnkhShield",
+        "SniperScope",
+        "DestroyerEmblem",
+        "CelestialStone",
+        "RangerEmblem",
+        "CosmicCarKey"
+      ],
+      "Weapons": [
+        "ChainGun × 1",
+        "GreaterHealingPotion × 30",
+        "ChlorophyteBullet × 9999"
+      ],
+      "Buffs": [
+        "UFOMount",
+        "Ironskin",
+        "Regeneration",
+        "Endurance",
+        "Lifeforce",
+        "Wrath",
+        "Rage",
+        "AmmoReservation",
+        "Campfire",
+        "HeartLamp",
+        "Swiftness",
+        "WellFed"
+      ],
+      "BaseHealth": 500,
+      "MaxHealth": 600,
+      "GameMode": 0,
+      "Mount": 7,
+      "StartingHealth": 502,
+      "SetupSpawns": 0,
+      "MaxWormParts": 0,
+      "FightTicks": 10643,
+      "BelowFloorTicks": 0,
+      "InZoneAtSpawn": true,
+      "OutsideZoneTicks": 0
+    },
+    "profile": "classic_candidate",
+    "boss": "moon_lord",
+    "attempt": 0,
+    "result": "victory",
+    "seconds": 177.38,
+    "hits": 15,
+    "damage_taken": 569,
+    "boss_hp_frac": 0,
+    "plan": "MoonLord",
+    "loadout": "min_preboss",
+    "speedup": 0.8,
+    "state": "ml_flat_night.jsonl"
+  },
+  "scope": "Isolated preset combat, not a route, acquisition record or leaderboard entry",
+  "window": {
+    "regularPolicy": 0,
+    "elapsed": 227.4945660829544,
+    "samples": 4710,
+    "visible": 0,
+    "frontmost": 0,
+    "activations": 0,
+    "failures": 0,
+    "pid": 57266
+  },
+  "offscreen_backend_confirmed": true,
+  "exit_codes": {
+    "client": 0,
+    "audit": 0
+  },
+  "audio": {
+    "VolumeMusic": 0.0,
+    "VolumeAmbient": 0.0,
+    "VolumeSound": 0.0
+  },
+  "light_floor": 0.38,
+  "capture": {
+    "scenario": "ml_flat_night",
+    "result": "victory",
+    "video": "ml_flat_night.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fight_ticks": 10643,
+    "result_row": 0,
+    "hurts": [
+      {
+        "t": 16.53,
+        "damage": 22,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 26.57,
+        "damage": 15,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 30.5,
+        "damage": 37,
+        "source": "PhantasmalSphere"
+      },
+      {
+        "t": 56.52,
+        "damage": 30,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 59.7,
+        "damage": 111,
+        "source": "PhantasmalDeathray"
+      },
+      {
+        "t": 85.5,
+        "damage": 60,
+        "source": "PhantasmalDeathray"
+      },
+      {
+        "t": 104.32,
+        "damage": 22,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 110.97,
+        "damage": 22,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 120,
+        "damage": 33,
+        "source": "PhantasmalSphere"
+      },
+      {
+        "t": 136.07,
+        "damage": 33,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 145.15,
+        "damage": 66,
+        "source": "PhantasmalDeathray"
+      },
+      {
+        "t": 159.23,
+        "damage": 33,
+        "source": "PhantasmalSphere"
+      },
+      {
+        "t": 163.37,
+        "damage": 30,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 164.38,
+        "damage": 22,
+        "source": "PhantasmalEye"
+      },
+      {
+        "t": 166.3,
+        "damage": 33,
+        "source": "PhantasmalSphere"
+      }
+    ],
+    "frames": 10643,
+    "drawn_frames": 10643,
+    "repeated_frames": 0,
+    "failed_reads": 0,
+    "fight_seconds": 177.38,
+    "wall_seconds": 209.45,
+    "realtime_factor": 0.847,
+    "readback_ms_per_frame": 2.89,
+    "unfocused_ticks": 10643,
+    "minimized_ticks": 0,
+    "hidden_ticks": 10643,
+    "ffmpeg_exit": 0
+  },
+  "stream": {
+    "codec_type": "video",
+    "width": 1920,
+    "height": 1080,
+    "r_frame_rate": "60/1",
+    "nb_frames": "10643",
+    "decoded_frames": 10643
+  },
+  "poster_frame": 1776,
+  "state_format": {
+    "frame_index": "zero-based",
+    "ticks_per_frame": 1,
+    "rate": 60,
+    "control_bits": [
+      "left",
+      "right",
+      "up",
+      "down",
+      "jump",
+      "fire",
+      "heal"
+    ],
+    "trace_rows": 10643
+  },
+  "sha256": {
+    "ml_flat_night.mp4": "73766e8146abb01150b77a1edfd5b9c3ec10bd3d09c60a4ce9d8e8ee140192ad",
+    "ml_flat_night.png": "7da5156126a280dd6ac3550dfc0d72a137807f463f3c723bdf30edddabdcbab5",
+    "ml_flat_night.jsonl": "54934201f60e5101d606e548bb815fa3b351f3190da80452f6ce7fed37c0d780",
+    "ml_flat_night.js": "5020d3b14c36a389b74d024c51deac4b867c890942666cd1400a8ed52ab6a5a5"
+  },
+  "batch": "frameA",
+  "client": "c5",
+  "producer": "Terraria_Agent 1830d8b6392ddaa23dce5f3506be945ce28f84cf with OpenTASBench isolated trial adapter"
+}
